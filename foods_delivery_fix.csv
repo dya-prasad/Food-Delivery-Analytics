@@ -1,0 +1,1001 @@
+﻿Order ID,Order Date,Customer ID,City,Restaurant,Food Category,Order Amount,Delivery Time (min),Customer Rating,Delivery Status,Payment Mode
+FD10001,2/2/2025 0:00,C0105,Kochi,Burger Hub,Indian,1592.78,57,4.2,Delivered,Cash
+FD10002,10/10/2025 0:00,C0279,Kozhikode,Spice Garden,Healthy Food,1652.73,39,4.1,Delivered,UPI
+FD10003,8/27/2025 0:00,C0213,Thrissur,Spice Garden,Indian,598.07,46,4.2,Delivered,Card
+FD10004,6/10/2025 0:00,C0080,Thiruvananthapuram,Dosa Point,Healthy Food,489.77,37,4.6,Delivered,Card
+FD10005,6/8/2025 0:00,C0250,Kottayam,Green Bowl,Pizza,835.46,36,3.6,Delivered,Wallet
+FD10006,11/10/2025 0:00,C0208,Kannur,Cafe Aroma,Indian,881.58,28,4.8,Delivered,Cash
+FD10007,2/1/2025 0:00,C0285,Thrissur,Dragon Wok,Indian,129.41,44,3.1,Delivered,UPI
+FD10008,9/12/2025 0:00,C0055,Kozhikode,Burger Hub,Chinese,1429.15,27,4.4,Delivered,UPI
+FD10009,3/15/2025 0:00,C0081,Kochi,Burger Hub,Chinese,1794.4,47,4.1,Delivered,UPI
+FD10010,2/4/2025 0:00,C0107,Kottayam,Malabar Kitchen,Indian,1008.2,52,3.5,Delivered,Wallet
+FD10011,7/12/2025 0:00,C0120,Kannur,Grill House,Desserts,772.27,43,4,Delivered,Wallet
+FD10012,12/23/2025 0:00,C0312,Kozhikode,Spice Garden,Indian,779.82,0,4,Cancelled,UPI
+FD10013,9/26/2025 0:00,C0257,Thrissur,Burger Hub,Healthy Food,281.41,44,3.3,Delivered,UPI
+FD10014,10/5/2025 0:00,C0191,Kottayam,Spice Garden,Indian,567.15,34,3.9,Delivered,Cash
+FD10015,9/19/2025 0:00,C0190,Kottayam,Green Bowl,Desserts,963.58,50,3.2,Delivered,UPI
+FD10016,10/14/2025 0:00,C0311,Kochi,Grill House,Indian,845.5,14,4.6,Delivered,Wallet
+FD10017,7/7/2025 0:00,C0157,Kottayam,Dosa Point,Chinese,1035.66,34,3.4,Delivered,UPI
+FD10018,2/16/2025 0:00,C0079,Kannur,Green Bowl,Fast Food,1546.43,12,4.8,Delivered,UPI
+FD10019,11/3/2025 0:00,C0048,Kottayam,Burger Hub,Indian,498.41,0,4,Cancelled,UPI
+FD10020,6/14/2025 0:00,C0116,Kozhikode,Malabar Kitchen,Healthy Food,166.48,56,3.5,Delivered,UPI
+FD10021,7/2/2025 0:00,C0229,Thrissur,Tasty Treats,Indian,184.22,50,3.5,Delivered,UPI
+FD10022,5/16/2025 0:00,C0165,Thiruvananthapuram,Pizza Corner,Fast Food,345.4,29,5,Delivered,Card
+FD10023,3/8/2025 0:00,C0148,Thrissur,Dragon Wok,Fast Food,1078.41,18,4.5,Delivered,UPI
+FD10024,12/5/2025 0:00,C0169,Thiruvananthapuram,Grill House,Fast Food,1477.75,10,4.3,Delivered,Cash
+FD10025,10/13/2025 0:00,C0342,Kozhikode,Pizza Corner,Indian,1609.83,31,4.5,Delivered,UPI
+FD10026,8/24/2025 0:00,C0350,Thiruvananthapuram,Pizza Corner,Indian,1186.99,69,2.3,Delivered,UPI
+FD10027,5/27/2025 0:00,C0057,Kozhikode,Burger Hub,Indian,797.28,44,4,Delivered,UPI
+FD10028,10/28/2025 0:00,C0041,Kozhikode,Dragon Wok,Chinese,379.58,31,5,Delivered,UPI
+FD10029,7/19/2025 0:00,C0086,Kochi,Green Bowl,Indian,794.38,44,4.1,Delivered,UPI
+FD10030,6/11/2025 0:00,C0299,Kottayam,Pizza Corner,Desserts,678.46,18,4.3,Delivered,UPI
+FD10031,6/14/2025 0:00,C0161,Kozhikode,Pizza Corner,Fast Food,1581.64,34,4.5,Delivered,Card
+FD10032,3/24/2025 0:00,C0303,Kannur,Spice Garden,Fast Food,937.69,39,4.6,Delivered,Card
+FD10033,2/3/2025 0:00,C0227,Thiruvananthapuram,Green Bowl,Chinese,500.01,37,2.8,Delivered,Wallet
+FD10034,7/22/2025 0:00,C0194,Kottayam,Dosa Point,Indian,605.19,48,2.9,Delivered,UPI
+FD10035,11/21/2025 0:00,C0099,Thiruvananthapuram,Pizza Corner,Fast Food,349.27,0,4,Cancelled,Card
+FD10036,1/24/2025 0:00,C0121,Thrissur,Spice Garden,Chinese,1663.22,47,3.5,Delivered,Cash
+FD10037,11/10/2025 0:00,C0052,Kozhikode,Green Bowl,Chinese,204.58,29,5,Delivered,UPI
+FD10038,10/30/2025 0:00,C0182,Kozhikode,Dosa Point,Fast Food,141.58,50,3.7,Delivered,UPI
+FD10039,4/12/2025 0:00,C0099,Thrissur,Malabar Kitchen,Fast Food,427.42,59,2.6,Delivered,Cash
+FD10040,8/19/2025 0:00,C0103,Kottayam,Pizza Corner,Desserts,1482.27,25,3.4,Delivered,Card
+FD10041,3/2/2025 0:00,C0014,Thiruvananthapuram,Burger Hub,Indian,999.42,26,2.4,Delivered,UPI
+FD10042,10/4/2025 0:00,C0280,Kannur,Dragon Wok,Fast Food,1171.42,55,3.7,Delivered,UPI
+FD10043,9/13/2025 0:00,C0329,Thiruvananthapuram,Cafe Aroma,Indian,720.99,36,4,Delivered,Wallet
+FD10044,5/10/2025 0:00,C0175,Thiruvananthapuram,Dragon Wok,Chinese,235.38,56,3.6,Delivered,UPI
+FD10045,1/25/2025 0:00,C0188,Thiruvananthapuram,Tasty Treats,Pizza,1558.35,0,4,Cancelled,Wallet
+FD10046,12/21/2025 0:00,C0325,Kannur,Dragon Wok,Indian,442.38,57,4,Delivered,Card
+FD10047,6/12/2025 0:00,C0180,Kochi,Malabar Kitchen,Fast Food,175.54,40,3.9,Delivered,Card
+FD10048,11/22/2025 0:00,C0218,Kozhikode,Spice Garden,Chinese,1082.14,41,2.6,Delivered,Card
+FD10049,9/5/2025 0:00,C0150,Kozhikode,Malabar Kitchen,Indian,259.93,58,4.2,Delivered,UPI
+FD10050,10/12/2025 0:00,C0181,Kottayam,Dragon Wok,Desserts,280.88,33,4.5,Delivered,Cash
+FD10051,10/5/2025 0:00,C0183,Kozhikode,Dosa Point,Chinese,1464.63,26,4.4,Delivered,Card
+FD10052,3/13/2025 0:00,C0249,Kannur,Grill House,Pizza,945.9,32,4.8,Delivered,Card
+FD10053,5/13/2025 0:00,C0212,Kottayam,Grill House,Chinese,525.73,44,3.2,Delivered,UPI
+FD10054,6/20/2025 0:00,C0177,Kottayam,Pizza Corner,Desserts,705.69,18,5,Delivered,UPI
+FD10055,7/1/2025 0:00,C0027,Kottayam,Spice Garden,Chinese,1345.12,46,3.3,Delivered,UPI
+FD10056,1/16/2025 0:00,C0317,Kochi,Pizza Corner,Chinese,231.47,31,4.6,Delivered,UPI
+FD10057,7/19/2025 0:00,C0311,Kozhikode,Cafe Aroma,Pizza,315.69,53,2.8,Delivered,Cash
+FD10058,2/26/2025 0:00,C0065,Thrissur,Cafe Aroma,Chinese,1155.32,10,3.8,Delivered,Card
+FD10059,9/29/2025 0:00,C0103,Thiruvananthapuram,Spice Garden,Chinese,1139.71,28,5,Delivered,Card
+FD10060,9/7/2025 0:00,C0341,Kochi,Burger Hub,Desserts,1753.74,16,4.2,Delivered,Cash
+FD10061,12/3/2025 0:00,C0113,Kochi,Tasty Treats,Fast Food,749.24,27,4.7,Delivered,UPI
+FD10062,9/29/2025 0:00,C0285,Kottayam,Dosa Point,Pizza,229.33,41,4.2,Delivered,UPI
+FD10063,5/14/2025 0:00,C0276,Thrissur,Grill House,Fast Food,1023.06,36,4,Delivered,UPI
+FD10064,12/20/2025 0:00,C0302,Thiruvananthapuram,Dragon Wok,Healthy Food,1192.42,0,4,Cancelled,UPI
+FD10065,5/30/2025 0:00,C0006,Kottayam,Pizza Corner,Healthy Food,354.53,0,4,Cancelled,UPI
+FD10066,4/29/2025 0:00,C0170,Kottayam,Spice Garden,Fast Food,1048.81,41,2.9,Delivered,UPI
+FD10067,11/27/2025 0:00,C0198,Kottayam,Dosa Point,Chinese,452.25,25,3.7,Delivered,UPI
+FD10068,5/16/2025 0:00,C0294,Kannur,Tasty Treats,Indian,1539.15,47,4.3,Delivered,Cash
+FD10069,1/28/2025 0:00,C0079,Kannur,Grill House,Fast Food,1523.07,47,4.2,Delivered,UPI
+FD10070,6/21/2025 0:00,C0108,Thiruvananthapuram,Tasty Treats,Healthy Food,841.78,43,3,Delivered,UPI
+FD10071,10/18/2025 0:00,C0063,Kottayam,Tasty Treats,Fast Food,1744.13,45,3.5,Delivered,UPI
+FD10072,3/11/2025 0:00,C0267,Kozhikode,Malabar Kitchen,Indian,1766.02,42,3.6,Delivered,Cash
+FD10073,6/18/2025 0:00,C0350,Kozhikode,Spice Garden,Chinese,337.14,64,3.5,Delivered,Cash
+FD10074,2/17/2025 0:00,C0050,Thrissur,Cafe Aroma,Fast Food,737.76,37,3.2,Delivered,UPI
+FD10075,9/8/2025 0:00,C0082,Thrissur,Cafe Aroma,Healthy Food,1128.54,34,3.7,Delivered,UPI
+FD10076,6/23/2025 0:00,C0108,Kozhikode,Burger Hub,Indian,262.53,28,3.7,Delivered,Wallet
+FD10077,5/1/2025 0:00,C0312,Kannur,Dragon Wok,Fast Food,762.86,25,4.7,Delivered,Cash
+FD10078,3/24/2025 0:00,C0157,Thiruvananthapuram,Malabar Kitchen,Pizza,558.77,22,4.8,Delivered,Cash
+FD10079,7/26/2025 0:00,C0099,Kochi,Green Bowl,Desserts,1719.44,26,4.1,Delivered,Cash
+FD10080,9/2/2025 0:00,C0113,Kochi,Cafe Aroma,Indian,811.46,37,3.8,Delivered,Card
+FD10081,12/10/2025 0:00,C0210,Kottayam,Cafe Aroma,Desserts,1401.29,42,4.1,Delivered,Card
+FD10082,6/9/2025 0:00,C0136,Kozhikode,Burger Hub,Fast Food,769.67,39,3.5,Delivered,UPI
+FD10083,2/28/2025 0:00,C0050,Kozhikode,Malabar Kitchen,Pizza,341.44,28,4,Delivered,Cash
+FD10084,10/31/2025 0:00,C0288,Thrissur,Cafe Aroma,Indian,1570.09,50,3.3,Delivered,UPI
+FD10085,8/18/2025 0:00,C0148,Kozhikode,Grill House,Fast Food,120.7,48,3.5,Delivered,Cash
+FD10086,9/13/2025 0:00,C0090,Thrissur,Spice Garden,Fast Food,213.98,36,3.3,Delivered,UPI
+FD10087,2/5/2025 0:00,C0255,Kochi,Cafe Aroma,Chinese,732.17,0,4,Cancelled,UPI
+FD10088,4/25/2025 0:00,C0261,Kochi,Green Bowl,Fast Food,1273.99,45,4.5,Delivered,Wallet
+FD10089,10/8/2025 0:00,C0055,Kannur,Tasty Treats,Fast Food,694.06,0,4,Cancelled,Card
+FD10090,10/31/2025 0:00,C0026,Kozhikode,Spice Garden,Fast Food,231.41,19,4.3,Delivered,UPI
+FD10091,6/8/2025 0:00,C0016,Thiruvananthapuram,Dosa Point,Indian,653.97,37,3.9,Delivered,Wallet
+FD10092,10/21/2025 0:00,C0269,Kozhikode,Dosa Point,Fast Food,531.57,41,4.2,Delivered,UPI
+FD10093,11/4/2025 0:00,C0220,Kozhikode,Dosa Point,Indian,129.11,26,4.2,Delivered,UPI
+FD10094,5/22/2025 0:00,C0278,Thiruvananthapuram,Dragon Wok,Desserts,1018.47,40,3.1,Delivered,Card
+FD10095,11/24/2025 0:00,C0220,Thiruvananthapuram,Grill House,Desserts,315.97,19,3.5,Delivered,UPI
+FD10096,4/16/2025 0:00,C0141,Kottayam,Cafe Aroma,Chinese,602.99,55,3.9,Delivered,UPI
+FD10097,3/29/2025 0:00,C0207,Kochi,Dragon Wok,Indian,1197.2,54,4.5,Delivered,Cash
+FD10098,9/7/2025 0:00,C0253,Thiruvananthapuram,Grill House,Indian,1338.19,35,2.7,Delivered,UPI
+FD10099,8/21/2025 0:00,C0140,Kozhikode,Dosa Point,Fast Food,562.61,43,4.2,Delivered,UPI
+FD10100,2/21/2025 0:00,C0321,Thrissur,Dosa Point,Healthy Food,673.05,10,5,Delivered,UPI
+FD10101,10/31/2025 0:00,C0315,Kannur,Tasty Treats,Fast Food,534.81,23,4.1,Delivered,Cash
+FD10102,3/14/2025 0:00,C0281,Kannur,Dragon Wok,Indian,1727.57,34,4.5,Delivered,UPI
+FD10103,10/21/2025 0:00,C0348,Thiruvananthapuram,Spice Garden,Indian,440.07,24,3.8,Delivered,UPI
+FD10104,1/3/2025 0:00,C0137,Thrissur,Tasty Treats,Indian,427.74,47,3.9,Delivered,Card
+FD10105,10/18/2025 0:00,C0040,Kochi,Green Bowl,Healthy Food,867.66,64,2.7,Delivered,UPI
+FD10106,10/15/2025 0:00,C0170,Thrissur,Grill House,Fast Food,438.03,23,2.7,Delivered,UPI
+FD10107,10/12/2025 0:00,C0262,Kochi,Spice Garden,Fast Food,383.27,27,4.8,Delivered,Card
+FD10108,8/31/2025 0:00,C0273,Kochi,Dosa Point,Chinese,281.08,41,3.4,Delivered,Card
+FD10109,6/22/2025 0:00,C0136,Kottayam,Burger Hub,Desserts,1195.49,59,3.5,Delivered,UPI
+FD10110,9/15/2025 0:00,C0103,Thiruvananthapuram,Cafe Aroma,Chinese,1148.3,22,3.4,Delivered,Card
+FD10111,4/12/2025 0:00,C0156,Kozhikode,Cafe Aroma,Healthy Food,1212.27,41,3.1,Delivered,Card
+FD10112,10/12/2025 0:00,C0282,Kochi,Pizza Corner,Healthy Food,1419.14,62,3.7,Delivered,UPI
+FD10113,7/22/2025 0:00,C0022,Kottayam,Cafe Aroma,Fast Food,668.28,17,3.8,Delivered,Card
+FD10114,6/17/2025 0:00,C0115,Kottayam,Green Bowl,Healthy Food,1662.95,21,4.5,Delivered,Card
+FD10115,7/4/2025 0:00,C0081,Thrissur,Grill House,Indian,1351.78,32,4.4,Delivered,Cash
+FD10116,7/27/2025 0:00,C0283,Kannur,Dragon Wok,Pizza,1471.91,0,4,Cancelled,Cash
+FD10117,1/14/2025 0:00,C0165,Kozhikode,Spice Garden,Indian,1331.22,49,4.1,Delivered,Card
+FD10118,2/21/2025 0:00,C0031,Thiruvananthapuram,Pizza Corner,Fast Food,722.21,41,5,Delivered,Wallet
+FD10119,3/31/2025 0:00,C0092,Kochi,Green Bowl,Indian,595.49,15,3.6,Delivered,Cash
+FD10120,2/11/2025 0:00,C0016,Thiruvananthapuram,Pizza Corner,Indian,829.83,45,3.9,Delivered,Card
+FD10121,6/10/2025 0:00,C0167,Thiruvananthapuram,Burger Hub,Indian,283.01,0,4,Cancelled,Card
+FD10122,9/1/2025 0:00,C0350,Thiruvananthapuram,Grill House,Chinese,878.15,55,4.7,Delivered,Card
+FD10123,8/27/2025 0:00,C0199,Thiruvananthapuram,Cafe Aroma,Fast Food,192.48,30,3.2,Delivered,Wallet
+FD10124,6/21/2025 0:00,C0305,Thrissur,Green Bowl,Fast Food,126.63,30,4,Delivered,UPI
+FD10125,11/9/2025 0:00,C0260,Kochi,Pizza Corner,Chinese,1684.92,45,4.9,Delivered,UPI
+FD10126,7/26/2025 0:00,C0309,Thrissur,Burger Hub,Desserts,1278.09,48,4.3,Delivered,Cash
+FD10127,1/29/2025 0:00,C0109,Kozhikode,Grill House,Desserts,1063.9,44,4.1,Delivered,UPI
+FD10128,10/7/2025 0:00,C0333,Kottayam,Malabar Kitchen,Indian,693.05,16,4.2,Delivered,Cash
+FD10129,7/29/2025 0:00,C0084,Thrissur,Spice Garden,Chinese,1078.5,45,3.7,Delivered,Card
+FD10130,8/20/2025 0:00,C0154,Kannur,Malabar Kitchen,Fast Food,1617.85,25,4.4,Delivered,Wallet
+FD10131,7/26/2025 0:00,C0239,Kozhikode,Green Bowl,Pizza,1216,41,3.9,Delivered,UPI
+FD10132,7/22/2025 0:00,C0101,Thiruvananthapuram,Dosa Point,Chinese,1132.17,19,4.3,Delivered,Card
+FD10133,2/3/2025 0:00,C0093,Thrissur,Malabar Kitchen,Pizza,893.14,44,4,Delivered,UPI
+FD10134,7/24/2025 0:00,C0046,Thrissur,Grill House,Indian,700.77,28,3.7,Delivered,Cash
+FD10135,10/18/2025 0:00,C0002,Kozhikode,Dosa Point,Chinese,1293.56,21,4.6,Delivered,UPI
+FD10136,4/21/2025 0:00,C0176,Thrissur,Grill House,Pizza,1768.05,47,5,Delivered,Cash
+FD10137,8/9/2025 0:00,C0346,Kozhikode,Malabar Kitchen,Fast Food,833.59,41,2.9,Delivered,Cash
+FD10138,1/12/2025 0:00,C0078,Thiruvananthapuram,Dosa Point,Healthy Food,778.9,30,4.4,Delivered,Card
+FD10139,5/7/2025 0:00,C0155,Thiruvananthapuram,Malabar Kitchen,Indian,839.23,57,3.3,Delivered,Cash
+FD10140,6/9/2025 0:00,C0328,Kannur,Dosa Point,Indian,834.91,32,4.5,Delivered,UPI
+FD10141,12/25/2025 0:00,C0271,Kottayam,Dragon Wok,Indian,1784.25,38,4.1,Delivered,UPI
+FD10142,3/20/2025 0:00,C0002,Kochi,Malabar Kitchen,Indian,1307.39,41,4.5,Delivered,UPI
+FD10143,4/11/2025 0:00,C0176,Kannur,Grill House,Indian,723.43,30,4.9,Delivered,Wallet
+FD10144,5/30/2025 0:00,C0051,Kottayam,Cafe Aroma,Fast Food,744.12,44,4.1,Delivered,Wallet
+FD10145,12/29/2025 0:00,C0087,Kochi,Cafe Aroma,Fast Food,843.74,31,4.9,Delivered,UPI
+FD10146,11/8/2025 0:00,C0087,Kottayam,Pizza Corner,Pizza,181.68,33,2.6,Delivered,UPI
+FD10147,1/13/2025 0:00,C0215,Thrissur,Dragon Wok,Chinese,1006.73,56,4.9,Delivered,UPI
+FD10148,3/27/2025 0:00,C0070,Kannur,Burger Hub,Indian,1483.12,24,4.5,Delivered,Cash
+FD10149,10/27/2025 0:00,C0089,Kozhikode,Burger Hub,Pizza,1229.75,10,5,Delivered,UPI
+FD10150,1/22/2025 0:00,C0080,Thrissur,Grill House,Indian,453.35,59,3,Delivered,UPI
+FD10151,11/9/2025 0:00,C0125,Thiruvananthapuram,Burger Hub,Healthy Food,1343.1,71,3.1,Delivered,UPI
+FD10152,4/13/2025 0:00,C0230,Thiruvananthapuram,Cafe Aroma,Indian,1328.69,33,4.2,Delivered,UPI
+FD10153,12/1/2025 0:00,C0140,Thrissur,Green Bowl,Fast Food,561.07,13,4.4,Delivered,UPI
+FD10154,4/18/2025 0:00,C0115,Kottayam,Malabar Kitchen,Healthy Food,1166.43,34,4.3,Delivered,UPI
+FD10155,6/8/2025 0:00,C0182,Kannur,Spice Garden,Fast Food,1146.39,34,4.8,Delivered,Cash
+FD10156,8/30/2025 0:00,C0216,Kottayam,Dosa Point,Fast Food,1530.84,0,4,Cancelled,Cash
+FD10157,2/16/2025 0:00,C0006,Thrissur,Dragon Wok,Pizza,348.6,24,4.9,Delivered,UPI
+FD10158,7/23/2025 0:00,C0312,Thrissur,Green Bowl,Indian,447.33,46,4,Delivered,Cash
+FD10159,7/4/2025 0:00,C0321,Kozhikode,Cafe Aroma,Pizza,936.43,0,4,Cancelled,Cash
+FD10160,10/14/2025 0:00,C0211,Kottayam,Malabar Kitchen,Healthy Food,194.16,19,3.3,Delivered,Card
+FD10161,12/30/2025 0:00,C0202,Thiruvananthapuram,Tasty Treats,Desserts,818.2,47,4.3,Delivered,Wallet
+FD10162,8/31/2025 0:00,C0244,Thiruvananthapuram,Pizza Corner,Fast Food,1444.21,65,2.2,Delivered,UPI
+FD10163,5/30/2025 0:00,C0155,Kannur,Tasty Treats,Chinese,369.84,40,4.5,Delivered,Card
+FD10164,5/29/2025 0:00,C0128,Thrissur,Burger Hub,Pizza,892.71,34,3.1,Delivered,Card
+FD10165,6/2/2025 0:00,C0124,Kozhikode,Green Bowl,Fast Food,1782.81,36,4.1,Delivered,Cash
+FD10166,10/25/2025 0:00,C0056,Kannur,Tasty Treats,Indian,969.95,46,3.9,Delivered,UPI
+FD10167,4/28/2025 0:00,C0295,Kannur,Tasty Treats,Indian,957.18,16,5,Delivered,UPI
+FD10168,3/2/2025 0:00,C0113,Thiruvananthapuram,Green Bowl,Indian,1058.77,40,3.9,Delivered,UPI
+FD10169,5/3/2025 0:00,C0100,Thrissur,Dosa Point,Fast Food,432.49,33,3.7,Delivered,Wallet
+FD10170,1/9/2025 0:00,C0338,Kozhikode,Tasty Treats,Indian,367.24,62,3.4,Delivered,Cash
+FD10171,2/8/2025 0:00,C0178,Kottayam,Pizza Corner,Indian,1257.96,36,4.9,Delivered,UPI
+FD10172,2/2/2025 0:00,C0218,Kannur,Pizza Corner,Indian,784.89,60,4.1,Delivered,Cash
+FD10173,10/9/2025 0:00,C0086,Thrissur,Dosa Point,Desserts,607.04,24,4,Delivered,UPI
+FD10174,9/21/2025 0:00,C0098,Kottayam,Grill House,Indian,172.74,46,3.8,Delivered,UPI
+FD10175,9/12/2025 0:00,C0255,Thrissur,Dragon Wok,Indian,1541.36,42,3,Delivered,Cash
+FD10176,6/18/2025 0:00,C0158,Kannur,Dosa Point,Fast Food,174.31,0,4,Cancelled,Cash
+FD10177,9/19/2025 0:00,C0052,Kozhikode,Grill House,Indian,1379.97,40,2.9,Delivered,Card
+FD10178,2/28/2025 0:00,C0293,Kozhikode,Cafe Aroma,Desserts,761.74,54,4.4,Delivered,Cash
+FD10179,11/25/2025 0:00,C0141,Kozhikode,Tasty Treats,Desserts,1125.8,34,4.2,Delivered,Cash
+FD10180,7/2/2025 0:00,C0234,Kannur,Burger Hub,Chinese,536.1,16,5,Delivered,Card
+FD10181,12/9/2025 0:00,C0120,Thrissur,Dosa Point,Fast Food,381.07,38,3.3,Delivered,UPI
+FD10182,2/25/2025 0:00,C0197,Kochi,Dosa Point,Chinese,1016.09,26,4.1,Delivered,Cash
+FD10183,7/1/2025 0:00,C0272,Kochi,Pizza Corner,Indian,1288.64,0,4,Cancelled,Card
+FD10184,9/12/2025 0:00,C0310,Thrissur,Cafe Aroma,Chinese,448.43,37,4.9,Delivered,UPI
+FD10185,6/30/2025 0:00,C0073,Kottayam,Cafe Aroma,Indian,853.08,16,3.9,Delivered,UPI
+FD10186,6/12/2025 0:00,C0236,Kozhikode,Malabar Kitchen,Indian,867.02,17,4.5,Delivered,UPI
+FD10187,3/2/2025 0:00,C0321,Thrissur,Green Bowl,Fast Food,482.84,44,4,Delivered,UPI
+FD10188,5/20/2025 0:00,C0225,Kottayam,Burger Hub,Indian,1069.28,31,4.3,Delivered,Cash
+FD10189,3/29/2025 0:00,C0051,Thrissur,Burger Hub,Indian,365.17,10,3.9,Delivered,UPI
+FD10190,4/21/2025 0:00,C0067,Kannur,Pizza Corner,Fast Food,976.38,48,3.9,Delivered,Cash
+FD10191,9/7/2025 0:00,C0071,Thrissur,Malabar Kitchen,Fast Food,310.56,42,3,Delivered,UPI
+FD10192,8/19/2025 0:00,C0038,Kottayam,Pizza Corner,Indian,935.71,29,4.3,Delivered,UPI
+FD10193,8/10/2025 0:00,C0264,Kottayam,Burger Hub,Indian,643.49,21,4.6,Delivered,UPI
+FD10194,5/13/2025 0:00,C0338,Thrissur,Green Bowl,Indian,879.77,49,3.8,Delivered,UPI
+FD10195,12/17/2025 0:00,C0181,Kochi,Dosa Point,Indian,848.7,43,3,Delivered,Wallet
+FD10196,2/1/2025 0:00,C0210,Kozhikode,Malabar Kitchen,Healthy Food,1645.33,69,4.3,Delivered,UPI
+FD10197,5/6/2025 0:00,C0271,Kochi,Tasty Treats,Desserts,943.09,43,4.2,Delivered,UPI
+FD10198,2/13/2025 0:00,C0146,Thrissur,Pizza Corner,Chinese,1495.08,43,3.5,Delivered,UPI
+FD10199,5/4/2025 0:00,C0166,Kochi,Dragon Wok,Chinese,499.1,36,3.9,Delivered,UPI
+FD10200,12/18/2025 0:00,C0207,Thrissur,Dosa Point,Pizza,711.5,49,3,Delivered,Cash
+FD10201,5/14/2025 0:00,C0107,Kozhikode,Grill House,Fast Food,246.15,46,3.3,Delivered,Card
+FD10202,11/28/2025 0:00,C0022,Kochi,Spice Garden,Indian,826.86,54,3.5,Delivered,UPI
+FD10203,6/30/2025 0:00,C0199,Kochi,Cafe Aroma,Indian,1243.42,31,4.9,Delivered,Cash
+FD10204,9/13/2025 0:00,C0288,Thrissur,Malabar Kitchen,Fast Food,1528.12,32,3.7,Delivered,Cash
+FD10205,6/16/2025 0:00,C0026,Kochi,Spice Garden,Fast Food,1070.74,32,4.6,Delivered,Card
+FD10206,4/8/2025 0:00,C0076,Kannur,Dosa Point,Indian,1195.32,48,3.6,Delivered,Cash
+FD10207,10/6/2025 0:00,C0093,Kottayam,Burger Hub,Chinese,417.81,57,4,Delivered,UPI
+FD10208,12/20/2025 0:00,C0282,Kottayam,Burger Hub,Chinese,182.51,32,4,Delivered,Card
+FD10209,4/7/2025 0:00,C0177,Thiruvananthapuram,Grill House,Indian,1450.04,32,4.7,Delivered,Card
+FD10210,10/12/2025 0:00,C0188,Kottayam,Pizza Corner,Fast Food,400.62,42,3.7,Delivered,UPI
+FD10211,4/6/2025 0:00,C0226,Thrissur,Tasty Treats,Pizza,273.16,35,3.1,Delivered,Wallet
+FD10212,9/19/2025 0:00,C0097,Kozhikode,Pizza Corner,Fast Food,1695.1,50,3,Delivered,Card
+FD10213,10/15/2025 0:00,C0250,Kochi,Burger Hub,Indian,1738.72,10,4.1,Delivered,UPI
+FD10214,6/14/2025 0:00,C0011,Thrissur,Spice Garden,Indian,1155.31,27,3.4,Delivered,Card
+FD10215,9/26/2025 0:00,C0040,Kottayam,Spice Garden,Healthy Food,756.11,28,4.5,Delivered,Cash
+FD10216,4/10/2025 0:00,C0286,Kochi,Green Bowl,Fast Food,1519.84,10,4.1,Delivered,Cash
+FD10217,1/29/2025 0:00,C0231,Kochi,Green Bowl,Indian,463.93,25,5,Delivered,Cash
+FD10218,2/5/2025 0:00,C0062,Kozhikode,Spice Garden,Indian,841.38,26,3.1,Delivered,Card
+FD10219,6/13/2025 0:00,C0154,Thrissur,Malabar Kitchen,Healthy Food,719.79,35,4.2,Delivered,Cash
+FD10220,11/26/2025 0:00,C0019,Kozhikode,Pizza Corner,Pizza,1653.34,52,3.2,Delivered,Cash
+FD10221,2/16/2025 0:00,C0236,Kozhikode,Tasty Treats,Healthy Food,1665.23,35,3.8,Delivered,UPI
+FD10222,6/16/2025 0:00,C0265,Thiruvananthapuram,Grill House,Fast Food,1213.49,25,4.3,Delivered,UPI
+FD10223,9/14/2025 0:00,C0098,Kochi,Dosa Point,Chinese,306.04,37,2.6,Delivered,Card
+FD10224,3/15/2025 0:00,C0123,Kochi,Grill House,Chinese,930.08,52,4,Delivered,Card
+FD10225,9/21/2025 0:00,C0083,Kochi,Burger Hub,Indian,532.15,25,5,Delivered,UPI
+FD10226,4/22/2025 0:00,C0137,Kottayam,Pizza Corner,Pizza,1606.66,26,3.9,Delivered,Card
+FD10227,10/23/2025 0:00,C0096,Kottayam,Dragon Wok,Fast Food,352.52,45,4.1,Delivered,Card
+FD10228,7/31/2025 0:00,C0087,Kozhikode,Malabar Kitchen,Indian,211.24,35,4.8,Delivered,Cash
+FD10229,7/19/2025 0:00,C0151,Kochi,Cafe Aroma,Healthy Food,1303.44,46,3.9,Delivered,UPI
+FD10230,3/6/2025 0:00,C0301,Kozhikode,Green Bowl,Chinese,881.52,38,3.7,Delivered,Cash
+FD10231,6/19/2025 0:00,C0267,Kannur,Pizza Corner,Indian,1528.45,0,4,Cancelled,UPI
+FD10232,11/9/2025 0:00,C0105,Thiruvananthapuram,Cafe Aroma,Chinese,245.38,25,4.6,Delivered,UPI
+FD10233,1/8/2025 0:00,C0330,Kozhikode,Tasty Treats,Healthy Food,1465.81,38,4,Delivered,Cash
+FD10234,10/4/2025 0:00,C0074,Thrissur,Cafe Aroma,Desserts,182.72,35,3.4,Delivered,Card
+FD10235,6/29/2025 0:00,C0319,Thiruvananthapuram,Green Bowl,Fast Food,167.16,0,4,Cancelled,UPI
+FD10236,9/20/2025 0:00,C0109,Kozhikode,Burger Hub,Desserts,895.01,18,3.9,Delivered,Card
+FD10237,8/31/2025 0:00,C0190,Kozhikode,Dosa Point,Healthy Food,491.77,47,3.6,Delivered,Card
+FD10238,6/7/2025 0:00,C0072,Kozhikode,Burger Hub,Healthy Food,1117.45,33,4.5,Delivered,UPI
+FD10239,4/23/2025 0:00,C0267,Kottayam,Dosa Point,Healthy Food,163.37,25,3.4,Delivered,UPI
+FD10240,8/17/2025 0:00,C0112,Thrissur,Green Bowl,Chinese,179.45,37,4.8,Delivered,Card
+FD10241,2/21/2025 0:00,C0306,Kochi,Dragon Wok,Pizza,1341.61,53,3,Delivered,Card
+FD10242,8/2/2025 0:00,C0030,Kochi,Cafe Aroma,Fast Food,473.08,10,4,Delivered,UPI
+FD10243,2/4/2025 0:00,C0176,Kozhikode,Green Bowl,Pizza,1222.78,19,5,Delivered,Cash
+FD10244,8/26/2025 0:00,C0056,Kannur,Cafe Aroma,Indian,1379.87,26,4.9,Delivered,Cash
+FD10245,8/18/2025 0:00,C0312,Kochi,Burger Hub,Pizza,219.68,57,3.9,Delivered,Card
+FD10246,1/31/2025 0:00,C0146,Kochi,Burger Hub,Desserts,1413.19,42,3.4,Delivered,Card
+FD10247,10/4/2025 0:00,C0237,Kottayam,Grill House,Chinese,570.95,48,3.6,Delivered,UPI
+FD10248,6/1/2025 0:00,C0308,Kozhikode,Tasty Treats,Desserts,774.44,23,4.3,Delivered,UPI
+FD10249,10/15/2025 0:00,C0188,Thiruvananthapuram,Green Bowl,Chinese,265.55,23,4.3,Delivered,UPI
+FD10250,1/16/2025 0:00,C0021,Thiruvananthapuram,Burger Hub,Indian,1528.9,44,3.9,Delivered,Wallet
+FD10251,3/7/2025 0:00,C0078,Thrissur,Pizza Corner,Indian,1062.02,39,4,Delivered,Card
+FD10252,6/30/2025 0:00,C0075,Thrissur,Dosa Point,Pizza,967.84,45,3.8,Delivered,Card
+FD10253,3/10/2025 0:00,C0320,Thrissur,Cafe Aroma,Fast Food,1747.17,36,3.2,Delivered,UPI
+FD10254,5/1/2025 0:00,C0318,Thiruvananthapuram,Grill House,Chinese,681.97,0,4,Cancelled,Cash
+FD10255,8/30/2025 0:00,C0167,Thrissur,Green Bowl,Fast Food,1616.51,40,4.6,Delivered,UPI
+FD10256,2/22/2025 0:00,C0312,Kannur,Green Bowl,Chinese,1329.08,48,3.1,Delivered,UPI
+FD10257,9/5/2025 0:00,C0087,Thiruvananthapuram,Burger Hub,Fast Food,1679.93,48,3.8,Delivered,UPI
+FD10258,2/7/2025 0:00,C0238,Kozhikode,Spice Garden,Healthy Food,1645.11,17,3.8,Delivered,Card
+FD10259,3/5/2025 0:00,C0138,Kochi,Green Bowl,Pizza,1784.93,0,4,Cancelled,UPI
+FD10260,8/3/2025 0:00,C0085,Thrissur,Tasty Treats,Pizza,341.22,51,3.7,Delivered,Cash
+FD10261,10/17/2025 0:00,C0088,Kochi,Burger Hub,Fast Food,1457.31,53,4.8,Delivered,Wallet
+FD10262,3/4/2025 0:00,C0147,Thiruvananthapuram,Green Bowl,Desserts,1471.55,25,4.5,Delivered,Cash
+FD10263,4/20/2025 0:00,C0119,Kottayam,Dosa Point,Indian,1202.55,14,3.5,Delivered,UPI
+FD10264,12/4/2025 0:00,C0074,Kochi,Cafe Aroma,Indian,588.49,39,4.5,Delivered,Card
+FD10265,12/28/2025 0:00,C0117,Kannur,Grill House,Indian,1741.45,50,3.4,Delivered,Cash
+FD10266,8/1/2025 0:00,C0046,Kozhikode,Malabar Kitchen,Fast Food,463.43,0,4,Cancelled,UPI
+FD10267,6/13/2025 0:00,C0340,Kozhikode,Malabar Kitchen,Fast Food,959.29,45,4.2,Delivered,Cash
+FD10268,5/7/2025 0:00,C0133,Thrissur,Cafe Aroma,Pizza,996.1,33,3.8,Delivered,Card
+FD10269,8/12/2025 0:00,C0038,Thrissur,Dosa Point,Chinese,391.87,26,4.8,Delivered,UPI
+FD10270,8/4/2025 0:00,C0202,Kozhikode,Pizza Corner,Indian,1333.85,38,3.6,Delivered,Cash
+FD10271,4/18/2025 0:00,C0310,Kannur,Dosa Point,Fast Food,269.3,34,3.7,Delivered,UPI
+FD10272,1/9/2025 0:00,C0126,Kannur,Burger Hub,Desserts,1284.4,25,3.8,Delivered,UPI
+FD10273,2/25/2025 0:00,C0296,Thiruvananthapuram,Green Bowl,Chinese,1545.67,65,3.4,Delivered,Card
+FD10274,12/16/2025 0:00,C0214,Kottayam,Malabar Kitchen,Indian,706.99,61,4.5,Delivered,UPI
+FD10275,6/2/2025 0:00,C0259,Thiruvananthapuram,Grill House,Chinese,1311.83,53,4.3,Delivered,UPI
+FD10276,6/26/2025 0:00,C0104,Kannur,Spice Garden,Chinese,383.38,26,5,Delivered,UPI
+FD10277,6/20/2025 0:00,C0013,Thiruvananthapuram,Cafe Aroma,Indian,1541.19,49,5,Delivered,UPI
+FD10278,10/13/2025 0:00,C0122,Thiruvananthapuram,Pizza Corner,Chinese,1719.41,46,3.3,Delivered,UPI
+FD10279,1/24/2025 0:00,C0324,Kottayam,Spice Garden,Fast Food,376.53,44,4,Delivered,Cash
+FD10280,1/31/2025 0:00,C0277,Kottayam,Dosa Point,Chinese,1282.32,54,3.1,Delivered,UPI
+FD10281,4/11/2025 0:00,C0275,Kochi,Dosa Point,Chinese,969.8,46,3.5,Delivered,UPI
+FD10282,6/27/2025 0:00,C0308,Thrissur,Burger Hub,Indian,1012.92,48,3.5,Delivered,Card
+FD10283,9/2/2025 0:00,C0131,Kozhikode,Spice Garden,Desserts,1306.9,46,3.3,Delivered,Wallet
+FD10284,6/29/2025 0:00,C0113,Thrissur,Burger Hub,Chinese,941.08,42,3.3,Delivered,UPI
+FD10285,6/11/2025 0:00,C0324,Thrissur,Green Bowl,Chinese,1128.55,0,4,Cancelled,UPI
+FD10286,12/9/2025 0:00,C0201,Kannur,Burger Hub,Indian,507.91,39,3.3,Delivered,UPI
+FD10287,2/28/2025 0:00,C0105,Kannur,Dragon Wok,Fast Food,755.89,31,4.7,Delivered,UPI
+FD10288,7/28/2025 0:00,C0098,Thrissur,Spice Garden,Healthy Food,1573.6,21,3.7,Delivered,UPI
+FD10289,7/17/2025 0:00,C0308,Kottayam,Dragon Wok,Indian,304.64,0,4,Cancelled,Wallet
+FD10290,6/22/2025 0:00,C0019,Kannur,Cafe Aroma,Indian,1123.93,0,4,Cancelled,Card
+FD10291,10/22/2025 0:00,C0022,Thiruvananthapuram,Dragon Wok,Indian,429.6,56,3.9,Delivered,UPI
+FD10292,4/8/2025 0:00,C0259,Kottayam,Grill House,Fast Food,1542.19,41,3.2,Delivered,Wallet
+FD10293,12/15/2025 0:00,C0001,Kottayam,Grill House,Desserts,1092.79,56,5,Delivered,UPI
+FD10294,5/2/2025 0:00,C0060,Kochi,Spice Garden,Fast Food,797.12,38,4.8,Delivered,UPI
+FD10295,7/18/2025 0:00,C0347,Kannur,Malabar Kitchen,Chinese,539.71,41,4.2,Delivered,UPI
+FD10296,7/10/2025 0:00,C0149,Kottayam,Dragon Wok,Pizza,853.9,24,3.4,Delivered,UPI
+FD10297,11/7/2025 0:00,C0255,Kozhikode,Malabar Kitchen,Pizza,1728.79,43,4.1,Delivered,Card
+FD10298,6/10/2025 0:00,C0171,Kozhikode,Dragon Wok,Indian,975.47,39,3.3,Delivered,UPI
+FD10299,4/14/2025 0:00,C0032,Kozhikode,Dragon Wok,Indian,908.74,21,5,Delivered,Cash
+FD10300,1/8/2025 0:00,C0065,Kannur,Grill House,Chinese,1373.74,37,4.6,Delivered,UPI
+FD10301,5/13/2025 0:00,C0267,Kannur,Malabar Kitchen,Pizza,756.8,37,4.1,Delivered,Card
+FD10302,10/29/2025 0:00,C0034,Kottayam,Malabar Kitchen,Pizza,838.07,61,2.2,Delivered,Cash
+FD10303,1/4/2025 0:00,C0209,Thrissur,Spice Garden,Pizza,686.07,50,3.3,Delivered,Cash
+FD10304,11/24/2025 0:00,C0122,Kochi,Pizza Corner,Healthy Food,373.55,38,4.5,Delivered,UPI
+FD10305,7/18/2025 0:00,C0130,Kannur,Pizza Corner,Indian,1319.2,41,4.8,Delivered,Card
+FD10306,2/21/2025 0:00,C0334,Kochi,Green Bowl,Chinese,1586.69,39,4.8,Delivered,Cash
+FD10307,4/21/2025 0:00,C0213,Thiruvananthapuram,Green Bowl,Indian,1641.4,35,3.1,Delivered,UPI
+FD10308,7/22/2025 0:00,C0216,Kochi,Cafe Aroma,Healthy Food,1599.75,24,4.4,Delivered,Card
+FD10309,4/26/2025 0:00,C0123,Kannur,Dragon Wok,Fast Food,879,36,4.7,Delivered,UPI
+FD10310,2/9/2025 0:00,C0134,Kozhikode,Dragon Wok,Chinese,597.23,28,3.1,Delivered,UPI
+FD10311,9/1/2025 0:00,C0241,Thiruvananthapuram,Spice Garden,Indian,1191.71,22,4.3,Delivered,Cash
+FD10312,9/3/2025 0:00,C0014,Kochi,Green Bowl,Pizza,1723.9,45,4.2,Delivered,UPI
+FD10313,2/13/2025 0:00,C0084,Kozhikode,Dragon Wok,Pizza,1341.45,43,3.8,Delivered,UPI
+FD10314,4/13/2025 0:00,C0211,Kottayam,Pizza Corner,Pizza,951.35,15,3.1,Delivered,UPI
+FD10315,3/31/2025 0:00,C0219,Kannur,Green Bowl,Indian,1277.2,36,3.9,Delivered,UPI
+FD10316,8/29/2025 0:00,C0033,Thrissur,Dragon Wok,Desserts,1417.86,51,3.7,Delivered,UPI
+FD10317,9/24/2025 0:00,C0276,Thrissur,Dragon Wok,Pizza,1664.37,52,3.8,Delivered,UPI
+FD10318,9/23/2025 0:00,C0190,Kannur,Cafe Aroma,Pizza,1402.2,51,3.5,Delivered,Wallet
+FD10319,12/9/2025 0:00,C0084,Kannur,Green Bowl,Pizza,847.76,39,3.8,Delivered,Cash
+FD10320,10/8/2025 0:00,C0264,Thiruvananthapuram,Malabar Kitchen,Desserts,579.66,27,4.2,Delivered,Cash
+FD10321,4/28/2025 0:00,C0347,Kannur,Malabar Kitchen,Desserts,959.8,0,4,Cancelled,UPI
+FD10322,2/9/2025 0:00,C0149,Thrissur,Dosa Point,Fast Food,671.34,42,3.8,Delivered,Card
+FD10323,8/13/2025 0:00,C0100,Kannur,Green Bowl,Chinese,1703.84,43,3.7,Delivered,UPI
+FD10324,12/1/2025 0:00,C0105,Kochi,Green Bowl,Chinese,973.38,55,3.9,Delivered,UPI
+FD10325,12/22/2025 0:00,C0208,Kochi,Burger Hub,Healthy Food,913.05,52,2.6,Delivered,Cash
+FD10326,3/26/2025 0:00,C0017,Kannur,Green Bowl,Fast Food,704.97,36,4.4,Delivered,UPI
+FD10327,3/28/2025 0:00,C0170,Kottayam,Pizza Corner,Indian,1194.2,22,4.3,Delivered,Card
+FD10328,1/14/2025 0:00,C0009,Thiruvananthapuram,Tasty Treats,Indian,993.69,34,4.1,Delivered,Card
+FD10329,2/21/2025 0:00,C0014,Kannur,Cafe Aroma,Desserts,336.8,41,4.7,Delivered,Card
+FD10330,7/22/2025 0:00,C0151,Kochi,Dragon Wok,Healthy Food,1580.27,35,2.8,Delivered,UPI
+FD10331,7/19/2025 0:00,C0261,Kottayam,Green Bowl,Desserts,723.14,30,2.9,Delivered,UPI
+FD10332,5/16/2025 0:00,C0310,Thiruvananthapuram,Grill House,Chinese,846.73,41,4.2,Delivered,UPI
+FD10333,4/24/2025 0:00,C0031,Kochi,Grill House,Pizza,465.52,31,4.1,Delivered,Card
+FD10334,10/30/2025 0:00,C0086,Kottayam,Green Bowl,Healthy Food,1049.71,0,4,Cancelled,Card
+FD10335,6/17/2025 0:00,C0148,Kannur,Dragon Wok,Chinese,1299.45,42,3.7,Delivered,Wallet
+FD10336,10/23/2025 0:00,C0201,Kochi,Malabar Kitchen,Indian,1600.36,33,4.6,Delivered,UPI
+FD10337,12/18/2025 0:00,C0346,Kochi,Cafe Aroma,Desserts,206.7,41,4.6,Delivered,Card
+FD10338,4/26/2025 0:00,C0240,Thrissur,Malabar Kitchen,Indian,1755.2,42,4.3,Delivered,Cash
+FD10339,3/15/2025 0:00,C0189,Kochi,Pizza Corner,Fast Food,1302.41,23,4.1,Delivered,Card
+FD10340,12/14/2025 0:00,C0022,Kottayam,Burger Hub,Pizza,597.62,32,2.8,Delivered,Cash
+FD10341,8/20/2025 0:00,C0029,Kannur,Cafe Aroma,Pizza,463.52,57,4.3,Delivered,UPI
+FD10342,4/17/2025 0:00,C0054,Kottayam,Pizza Corner,Indian,617.43,23,5,Delivered,UPI
+FD10343,8/15/2025 0:00,C0232,Thiruvananthapuram,Cafe Aroma,Pizza,1591.22,10,4.8,Delivered,Wallet
+FD10344,7/7/2025 0:00,C0116,Thiruvananthapuram,Spice Garden,Indian,609.54,14,3.8,Delivered,UPI
+FD10345,11/27/2025 0:00,C0085,Kottayam,Tasty Treats,Healthy Food,897.54,38,4.5,Delivered,UPI
+FD10346,4/4/2025 0:00,C0235,Kochi,Green Bowl,Indian,1305.64,38,4.6,Delivered,UPI
+FD10347,12/28/2025 0:00,C0286,Thrissur,Green Bowl,Pizza,1584.94,36,5,Delivered,UPI
+FD10348,12/8/2025 0:00,C0154,Kozhikode,Burger Hub,Pizza,1226.4,54,3.3,Delivered,Wallet
+FD10349,3/7/2025 0:00,C0309,Kottayam,Spice Garden,Indian,1385.22,10,4.3,Delivered,UPI
+FD10350,3/2/2025 0:00,C0257,Thiruvananthapuram,Malabar Kitchen,Indian,411.19,43,4.5,Delivered,UPI
+FD10351,7/14/2025 0:00,C0251,Kottayam,Green Bowl,Pizza,1594.05,58,3.9,Delivered,Card
+FD10352,1/17/2025 0:00,C0304,Kottayam,Dragon Wok,Indian,583.21,23,3.5,Delivered,Cash
+FD10353,4/20/2025 0:00,C0065,Thiruvananthapuram,Green Bowl,Indian,335.68,0,4,Cancelled,UPI
+FD10354,6/8/2025 0:00,C0266,Kozhikode,Pizza Corner,Fast Food,1760.09,28,4.6,Delivered,UPI
+FD10355,12/20/2025 0:00,C0336,Kochi,Pizza Corner,Desserts,458.76,26,4.3,Delivered,UPI
+FD10356,12/29/2025 0:00,C0348,Kozhikode,Dosa Point,Fast Food,349.58,34,4.3,Delivered,UPI
+FD10357,2/25/2025 0:00,C0203,Thiruvananthapuram,Green Bowl,Chinese,1171.72,0,4,Cancelled,UPI
+FD10358,11/22/2025 0:00,C0265,Kochi,Grill House,Desserts,655.69,62,4.7,Delivered,UPI
+FD10359,2/3/2025 0:00,C0312,Thrissur,Green Bowl,Fast Food,344.03,34,3.5,Delivered,Card
+FD10360,10/1/2025 0:00,C0299,Thrissur,Tasty Treats,Fast Food,1129.88,0,4,Cancelled,Card
+FD10361,11/5/2025 0:00,C0315,Kochi,Spice Garden,Chinese,1395.1,38,4.1,Delivered,Card
+FD10362,11/22/2025 0:00,C0292,Thiruvananthapuram,Burger Hub,Chinese,1452.57,0,4,Cancelled,UPI
+FD10363,3/23/2025 0:00,C0134,Kochi,Cafe Aroma,Chinese,381.26,37,3.1,Delivered,UPI
+FD10364,11/23/2025 0:00,C0256,Kottayam,Malabar Kitchen,Pizza,1055.54,40,3.2,Delivered,Wallet
+FD10365,2/12/2025 0:00,C0144,Kozhikode,Green Bowl,Indian,1486.98,43,2.7,Delivered,Card
+FD10366,7/9/2025 0:00,C0281,Kochi,Tasty Treats,Pizza,390.63,79,3.6,Delivered,Cash
+FD10367,6/21/2025 0:00,C0284,Thiruvananthapuram,Spice Garden,Indian,468.91,0,4,Cancelled,UPI
+FD10368,4/26/2025 0:00,C0328,Kannur,Tasty Treats,Chinese,124.05,29,3.9,Delivered,UPI
+FD10369,1/9/2025 0:00,C0206,Thiruvananthapuram,Malabar Kitchen,Indian,1001.39,0,4,Cancelled,Cash
+FD10370,10/9/2025 0:00,C0167,Kottayam,Burger Hub,Fast Food,447.07,33,3.7,Delivered,Cash
+FD10371,5/3/2025 0:00,C0058,Kozhikode,Green Bowl,Pizza,1336.73,32,4.3,Delivered,UPI
+FD10372,8/30/2025 0:00,C0224,Thiruvananthapuram,Green Bowl,Chinese,1736.52,0,4,Cancelled,Wallet
+FD10373,5/30/2025 0:00,C0199,Thiruvananthapuram,Burger Hub,Indian,470.71,38,4.5,Delivered,Cash
+FD10374,5/17/2025 0:00,C0181,Kochi,Tasty Treats,Indian,1210.48,0,4,Cancelled,Cash
+FD10375,11/20/2025 0:00,C0237,Kottayam,Dragon Wok,Healthy Food,475.88,38,3.6,Delivered,UPI
+FD10376,2/4/2025 0:00,C0298,Kozhikode,Pizza Corner,Indian,150.25,42,3.9,Delivered,Card
+FD10377,9/26/2025 0:00,C0053,Kozhikode,Grill House,Pizza,1394.37,44,4.7,Delivered,Card
+FD10378,9/30/2025 0:00,C0151,Kochi,Dosa Point,Chinese,849.13,13,4.6,Delivered,UPI
+FD10379,5/19/2025 0:00,C0253,Kottayam,Dragon Wok,Indian,1710.6,47,3,Delivered,Cash
+FD10380,4/6/2025 0:00,C0287,Thiruvananthapuram,Spice Garden,Pizza,1017.6,25,4.6,Delivered,Cash
+FD10381,1/2/2025 0:00,C0273,Thrissur,Dragon Wok,Fast Food,384.57,19,3.6,Delivered,Card
+FD10382,12/8/2025 0:00,C0280,Kannur,Malabar Kitchen,Indian,875.62,37,5,Delivered,UPI
+FD10383,12/12/2025 0:00,C0300,Kottayam,Dragon Wok,Desserts,460.86,39,4.7,Delivered,Card
+FD10384,3/29/2025 0:00,C0337,Thrissur,Cafe Aroma,Indian,1595.09,29,4.4,Delivered,UPI
+FD10385,1/12/2025 0:00,C0213,Kannur,Pizza Corner,Chinese,1280.72,49,4,Delivered,UPI
+FD10386,2/14/2025 0:00,C0088,Thiruvananthapuram,Pizza Corner,Chinese,693.28,0,4,Cancelled,UPI
+FD10387,1/25/2025 0:00,C0198,Kannur,Spice Garden,Fast Food,1006.74,33,4.6,Delivered,UPI
+FD10388,10/31/2025 0:00,C0249,Thrissur,Dosa Point,Pizza,1244.73,30,3.9,Delivered,UPI
+FD10389,11/22/2025 0:00,C0036,Kozhikode,Dragon Wok,Indian,1435.2,37,4.2,Delivered,Cash
+FD10390,2/25/2025 0:00,C0265,Thiruvananthapuram,Green Bowl,Desserts,254.65,42,4.6,Delivered,Card
+FD10391,9/30/2025 0:00,C0191,Kottayam,Burger Hub,Fast Food,157.83,25,3.9,Delivered,UPI
+FD10392,3/7/2025 0:00,C0328,Kannur,Malabar Kitchen,Desserts,312.28,47,3.6,Delivered,Wallet
+FD10393,5/15/2025 0:00,C0075,Kottayam,Green Bowl,Healthy Food,783.59,39,3.3,Delivered,UPI
+FD10394,8/7/2025 0:00,C0318,Kochi,Grill House,Desserts,904.07,13,3.7,Delivered,Cash
+FD10395,9/20/2025 0:00,C0157,Kozhikode,Burger Hub,Fast Food,349.26,13,3.2,Delivered,Wallet
+FD10396,11/16/2025 0:00,C0201,Kottayam,Malabar Kitchen,Chinese,810.74,38,4.5,Delivered,Card
+FD10397,1/17/2025 0:00,C0232,Kozhikode,Dosa Point,Fast Food,861.93,35,5,Delivered,Cash
+FD10398,3/13/2025 0:00,C0203,Kottayam,Pizza Corner,Pizza,303.27,37,5,Delivered,Card
+FD10399,4/13/2025 0:00,C0317,Kottayam,Cafe Aroma,Chinese,1659.99,38,3,Delivered,UPI
+FD10400,4/24/2025 0:00,C0059,Kochi,Grill House,Pizza,1126.57,41,4.5,Delivered,UPI
+FD10401,12/31/2025 0:00,C0256,Thrissur,Malabar Kitchen,Indian,772.74,50,4.8,Delivered,UPI
+FD10402,10/11/2025 0:00,C0342,Thiruvananthapuram,Dragon Wok,Healthy Food,971.6,24,3.9,Delivered,UPI
+FD10403,4/27/2025 0:00,C0078,Kozhikode,Dragon Wok,Indian,647.85,23,4.3,Delivered,UPI
+FD10404,12/21/2025 0:00,C0090,Kozhikode,Dosa Point,Desserts,1555.28,24,2.9,Delivered,UPI
+FD10405,7/2/2025 0:00,C0167,Kottayam,Burger Hub,Indian,1086.03,42,4.2,Delivered,Card
+FD10406,7/2/2025 0:00,C0254,Kannur,Spice Garden,Indian,951.42,0,4,Cancelled,Card
+FD10407,6/8/2025 0:00,C0336,Kozhikode,Malabar Kitchen,Healthy Food,1650.29,32,4.3,Delivered,Card
+FD10408,2/22/2025 0:00,C0279,Thrissur,Burger Hub,Healthy Food,1527.81,10,3.4,Delivered,Card
+FD10409,12/8/2025 0:00,C0278,Thrissur,Pizza Corner,Pizza,1485.51,16,4.7,Delivered,UPI
+FD10410,1/6/2025 0:00,C0155,Thrissur,Dosa Point,Desserts,499.02,27,4.9,Delivered,UPI
+FD10411,3/5/2025 0:00,C0226,Thrissur,Tasty Treats,Indian,377.25,31,3.6,Delivered,Cash
+FD10412,3/25/2025 0:00,C0074,Kottayam,Pizza Corner,Healthy Food,1279.36,33,3.4,Delivered,Cash
+FD10413,4/12/2025 0:00,C0163,Kannur,Spice Garden,Chinese,907.32,39,2.7,Delivered,UPI
+FD10414,2/18/2025 0:00,C0067,Kottayam,Pizza Corner,Fast Food,1268.64,0,4,Cancelled,UPI
+FD10415,1/7/2025 0:00,C0010,Kochi,Green Bowl,Fast Food,1397.85,52,3.5,Delivered,Cash
+FD10416,9/5/2025 0:00,C0300,Kozhikode,Dragon Wok,Indian,616.13,29,3.2,Delivered,UPI
+FD10417,12/20/2025 0:00,C0282,Kozhikode,Malabar Kitchen,Fast Food,598.21,27,4.5,Delivered,UPI
+FD10418,2/14/2025 0:00,C0179,Thrissur,Pizza Corner,Pizza,944.6,44,3.7,Delivered,UPI
+FD10419,4/19/2025 0:00,C0006,Thrissur,Tasty Treats,Indian,579.56,18,3.6,Delivered,Cash
+FD10420,7/4/2025 0:00,C0032,Kottayam,Spice Garden,Desserts,1241.06,43,3.6,Delivered,Wallet
+FD10421,12/5/2025 0:00,C0040,Kozhikode,Pizza Corner,Fast Food,1374.51,39,4.7,Delivered,Cash
+FD10422,9/11/2025 0:00,C0251,Thiruvananthapuram,Spice Garden,Indian,913.03,36,4.5,Delivered,Card
+FD10423,10/7/2025 0:00,C0072,unknown,Tasty Treats,Fast Food,1335.98,59,3.7,Delivered,Card
+FD10424,8/1/2025 0:00,C0088,Kannur,Green Bowl,Indian,977.54,30,4.6,Delivered,UPI
+FD10425,6/2/2025 0:00,C0302,Thiruvananthapuram,Tasty Treats,Indian,1317.62,65,3,Delivered,Cash
+FD10426,3/14/2025 0:00,C0307,Kochi,Dosa Point,Pizza,497.95,35,4.1,Delivered,Cash
+FD10427,11/12/2025 0:00,C0268,Kannur,Malabar Kitchen,Indian,1361.26,0,4,Cancelled,Cash
+FD10428,10/21/2025 0:00,C0109,Thiruvananthapuram,Cafe Aroma,Indian,1321.41,39,3.7,Delivered,UPI
+FD10429,1/10/2025 0:00,C0203,Thrissur,Grill House,Pizza,567.9,24,4,Delivered,Card
+FD10430,9/19/2025 0:00,C0071,Kottayam,Burger Hub,Indian,1054.03,28,3.7,Delivered,Wallet
+FD10431,1/31/2025 0:00,C0301,Thiruvananthapuram,Grill House,Healthy Food,1556.92,43,4.3,Delivered,UPI
+FD10432,9/27/2025 0:00,C0030,Kozhikode,Burger Hub,Healthy Food,539.2,45,4.3,Delivered,UPI
+FD10433,10/29/2025 0:00,C0261,Thiruvananthapuram,Pizza Corner,Indian,1356.45,30,2.3,Delivered,UPI
+FD10434,2/17/2025 0:00,C0180,Kochi,Tasty Treats,Fast Food,1722.66,51,4.7,Delivered,Card
+FD10435,6/8/2025 0:00,C0266,Kochi,Spice Garden,Indian,1575.29,53,1.9,Delivered,Cash
+FD10436,2/15/2025 0:00,C0158,Thiruvananthapuram,Malabar Kitchen,Fast Food,794.55,57,3.4,Delivered,UPI
+FD10437,7/27/2025 0:00,C0056,Kozhikode,Burger Hub,Indian,1140.11,45,4.6,Delivered,Card
+FD10438,12/5/2025 0:00,C0263,Thrissur,Green Bowl,Desserts,1786.17,56,3.6,Delivered,UPI
+FD10439,1/30/2025 0:00,C0221,Kochi,Cafe Aroma,Indian,1074.97,0,4,Cancelled,UPI
+FD10440,5/26/2025 0:00,C0163,Kannur,Grill House,Pizza,313.25,34,3.4,Delivered,UPI
+FD10441,12/22/2025 0:00,C0131,Kottayam,Pizza Corner,Indian,196.32,27,4.9,Delivered,Cash
+FD10442,4/20/2025 0:00,C0121,Kochi,Tasty Treats,Indian,1447.73,40,2.8,Delivered,Cash
+FD10443,2/18/2025 0:00,C0169,Kannur,Green Bowl,Fast Food,831.7,31,4.9,Delivered,UPI
+FD10444,6/28/2025 0:00,C0092,Kochi,Green Bowl,Fast Food,534.65,36,4.1,Delivered,UPI
+FD10445,7/5/2025 0:00,C0099,Thrissur,Dosa Point,Desserts,704.09,62,3,Delivered,Card
+FD10446,8/30/2025 0:00,C0098,Kozhikode,Grill House,Indian,1392.39,36,3.7,Delivered,Cash
+FD10447,4/25/2025 0:00,C0005,Thrissur,Green Bowl,Indian,901.62,43,3.3,Delivered,Card
+FD10448,12/15/2025 0:00,C0325,Kannur,Spice Garden,Chinese,1579.08,35,4.7,Delivered,Cash
+FD10449,7/10/2025 0:00,C0083,Kannur,Grill House,Chinese,1354.67,39,4.5,Delivered,Card
+FD10450,4/15/2025 0:00,C0058,Thiruvananthapuram,Grill House,Healthy Food,1756.34,38,2.9,Delivered,UPI
+FD10451,12/17/2025 0:00,C0053,Thrissur,Malabar Kitchen,Desserts,1612.69,44,3.7,Delivered,Card
+FD10452,12/4/2025 0:00,C0346,Kannur,Tasty Treats,Healthy Food,547.64,53,3.3,Delivered,UPI
+FD10453,7/2/2025 0:00,C0167,Kottayam,Cafe Aroma,Indian,1227.22,59,4.7,Delivered,UPI
+FD10454,1/10/2025 0:00,C0115,Kannur,Tasty Treats,Chinese,154.51,42,3.1,Delivered,UPI
+FD10455,8/6/2025 0:00,C0142,Kozhikode,Green Bowl,Pizza,1785.06,46,5,Delivered,UPI
+FD10456,7/22/2025 0:00,C0031,Thiruvananthapuram,Grill House,Chinese,558.49,23,4.2,Delivered,Wallet
+FD10457,2/24/2025 0:00,C0110,unknown,Cafe Aroma,Pizza,1236.86,37,3.3,Delivered,Wallet
+FD10458,8/20/2025 0:00,C0088,Kottayam,Tasty Treats,Indian,1546.58,50,3.5,Delivered,Card
+FD10459,11/3/2025 0:00,C0282,Kannur,Burger Hub,Chinese,389.58,49,3.4,Delivered,UPI
+FD10460,2/8/2025 0:00,C0021,Kottayam,Green Bowl,Healthy Food,1544.44,41,3.2,Delivered,Card
+FD10461,9/22/2025 0:00,C0149,Kottayam,Dosa Point,Indian,140.57,50,4,Delivered,Card
+FD10462,2/21/2025 0:00,C0277,Thrissur,Pizza Corner,Desserts,862.52,44,3.2,Delivered,UPI
+FD10463,10/1/2025 0:00,C0292,Thiruvananthapuram,Tasty Treats,Chinese,913.02,54,2.5,Delivered,Cash
+FD10464,6/2/2025 0:00,C0180,Kozhikode,Dosa Point,Indian,748.47,0,4,Cancelled,Cash
+FD10465,1/3/2025 0:00,C0078,Kozhikode,Spice Garden,Indian,1105.13,33,3,Delivered,UPI
+FD10466,12/19/2025 0:00,C0118,Kottayam,Tasty Treats,Indian,1656.94,42,3.5,Delivered,Cash
+FD10467,3/2/2025 0:00,C0078,Thrissur,Dragon Wok,Fast Food,669.34,10,3.8,Delivered,Card
+FD10468,8/6/2025 0:00,C0232,Kottayam,Pizza Corner,Indian,1093.16,43,3.4,Delivered,UPI
+FD10469,3/8/2025 0:00,C0103,Kochi,Tasty Treats,Fast Food,1594.14,10,5,Delivered,UPI
+FD10470,12/7/2025 0:00,C0221,Kottayam,Dragon Wok,Healthy Food,1418.63,16,4.4,Delivered,Cash
+FD10471,9/27/2025 0:00,C0230,Thrissur,Spice Garden,Chinese,188.43,44,4.2,Delivered,Card
+FD10472,10/21/2025 0:00,C0329,Kannur,Dosa Point,Indian,1703.89,44,2.8,Delivered,Wallet
+FD10473,6/7/2025 0:00,C0130,Kozhikode,Pizza Corner,Chinese,198.37,23,3.8,Delivered,Card
+FD10474,6/20/2025 0:00,C0337,Kozhikode,Malabar Kitchen,Pizza,1109.11,29,4.3,Delivered,Cash
+FD10475,8/20/2025 0:00,C0141,Kochi,Dosa Point,Fast Food,1086.59,56,3.2,Delivered,Cash
+FD10476,10/14/2025 0:00,C0239,Kottayam,Spice Garden,Indian,1441.14,32,4.7,Delivered,Cash
+FD10477,11/6/2025 0:00,C0232,Kottayam,Spice Garden,Fast Food,369.38,67,2.9,Delivered,Cash
+FD10478,1/7/2025 0:00,C0287,Kannur,Green Bowl,Fast Food,421.34,38,3.9,Delivered,UPI
+FD10479,8/31/2025 0:00,C0165,Kochi,Grill House,Chinese,1383.54,43,3.6,Delivered,Cash
+FD10480,2/9/2025 0:00,C0278,Thiruvananthapuram,Spice Garden,Indian,371.17,59,3.9,Delivered,Card
+FD10481,4/16/2025 0:00,C0125,Kannur,Dragon Wok,Desserts,908.67,40,3.6,Delivered,Cash
+FD10482,10/30/2025 0:00,C0172,Kochi,Spice Garden,Indian,1349.17,0,4,Cancelled,Card
+FD10483,4/2/2025 0:00,C0175,Thrissur,Green Bowl,Indian,1214.09,37,3.9,Delivered,Cash
+FD10484,10/18/2025 0:00,C0247,Kozhikode,Green Bowl,Indian,473.82,38,3.6,Delivered,UPI
+FD10485,6/18/2025 0:00,C0217,Kannur,Green Bowl,Fast Food,630.65,20,4.6,Delivered,UPI
+FD10486,3/26/2025 0:00,C0028,Kannur,Spice Garden,Fast Food,1747.88,35,4.3,Delivered,UPI
+FD10487,5/2/2025 0:00,C0284,Kannur,Dragon Wok,Indian,873.77,28,4.1,Delivered,UPI
+FD10488,7/13/2025 0:00,C0266,Thiruvananthapuram,Pizza Corner,Chinese,194.69,50,3.6,Delivered,UPI
+FD10489,10/7/2025 0:00,C0037,Thrissur,Dragon Wok,Pizza,488.9,38,4.6,Delivered,UPI
+FD10490,8/10/2025 0:00,C0337,Kottayam,Dosa Point,Chinese,695.29,34,4,Delivered,UPI
+FD10491,12/7/2025 0:00,C0232,Kannur,Tasty Treats,Desserts,1799.14,37,4,Delivered,UPI
+FD10492,11/13/2025 0:00,C0030,Kochi,Malabar Kitchen,Chinese,628.52,41,4.1,Delivered,Card
+FD10493,10/2/2025 0:00,C0172,Kannur,Dosa Point,Indian,164.35,46,5,Delivered,Card
+FD10494,8/9/2025 0:00,C0293,Kozhikode,Grill House,Desserts,981.71,25,3.3,Delivered,UPI
+FD10495,4/16/2025 0:00,C0098,Kochi,Grill House,Healthy Food,260.46,24,4.7,Delivered,UPI
+FD10496,5/31/2025 0:00,C0327,Thrissur,Grill House,Chinese,580.43,52,2.7,Delivered,UPI
+FD10497,2/13/2025 0:00,C0147,Kottayam,Pizza Corner,Healthy Food,1787.2,33,4.3,Delivered,UPI
+FD10498,5/17/2025 0:00,C0080,Kochi,Tasty Treats,Fast Food,1303.79,20,5,Delivered,UPI
+FD10499,12/5/2025 0:00,C0125,Kochi,Malabar Kitchen,Chinese,205.12,44,4.3,Delivered,UPI
+FD10500,6/5/2025 0:00,C0184,Kannur,Grill House,Healthy Food,873.79,0,4,Cancelled,UPI
+FD10501,2/11/2025 0:00,C0241,Kannur,Grill House,Pizza,408.35,18,3.9,Delivered,Wallet
+FD10502,8/26/2025 0:00,C0325,Kochi,Cafe Aroma,Chinese,326.55,41,4,Delivered,Cash
+FD10503,12/18/2025 0:00,C0069,Kannur,Burger Hub,Fast Food,1106.27,48,3.8,Delivered,Card
+FD10504,11/13/2025 0:00,C0337,Kannur,Malabar Kitchen,Chinese,969.5,43,3.5,Delivered,UPI
+FD10505,4/11/2025 0:00,C0185,Kannur,Dragon Wok,Indian,1368.02,46,3.8,Delivered,UPI
+FD10506,6/15/2025 0:00,C0045,Thiruvananthapuram,Dragon Wok,Desserts,1619.07,20,4.4,Delivered,Wallet
+FD10507,7/13/2025 0:00,C0325,Thrissur,Malabar Kitchen,Fast Food,534.43,0,4,Cancelled,UPI
+FD10508,4/1/2025 0:00,C0123,Kannur,Burger Hub,Fast Food,1670.63,34,3.6,Delivered,Cash
+FD10509,4/9/2025 0:00,C0218,Kannur,Burger Hub,Fast Food,990.23,32,3.3,Delivered,Wallet
+FD10510,3/28/2025 0:00,C0245,Thrissur,Dosa Point,Fast Food,554.84,49,4.2,Delivered,Cash
+FD10511,12/30/2025 0:00,C0005,Thiruvananthapuram,Green Bowl,Chinese,1540.92,0,4,Cancelled,UPI
+FD10512,9/30/2025 0:00,C0078,Kochi,Green Bowl,Desserts,179.69,61,3.9,Delivered,Cash
+FD10513,11/3/2025 0:00,C0241,Thiruvananthapuram,Cafe Aroma,Fast Food,1059.98,55,4.5,Delivered,UPI
+FD10514,10/26/2025 0:00,C0114,Kochi,Spice Garden,Pizza,1332.32,37,4.1,Delivered,UPI
+FD10515,12/17/2025 0:00,C0004,Thiruvananthapuram,Dragon Wok,Fast Food,590.36,43,4.3,Delivered,UPI
+FD10516,2/8/2025 0:00,C0009,Kochi,Pizza Corner,Chinese,1570.67,48,4.1,Delivered,Card
+FD10517,11/18/2025 0:00,C0290,Kottayam,Grill House,Indian,523.68,40,4,Delivered,Cash
+FD10518,1/25/2025 0:00,C0054,Thrissur,Grill House,Chinese,1530.99,40,3.7,Delivered,UPI
+FD10519,6/23/2025 0:00,C0036,Thrissur,Tasty Treats,Indian,251.96,49,5,Delivered,UPI
+FD10520,8/5/2025 0:00,C0197,Kottayam,Malabar Kitchen,Pizza,388.68,37,3.8,Delivered,Cash
+FD10521,5/11/2025 0:00,C0042,Kozhikode,Pizza Corner,Healthy Food,760.05,29,3.7,Delivered,Card
+FD10522,2/23/2025 0:00,C0229,Kozhikode,Burger Hub,Chinese,1554.81,33,4.4,Delivered,UPI
+FD10523,3/12/2025 0:00,C0191,Thiruvananthapuram,Grill House,Chinese,362.9,46,4.1,Delivered,UPI
+FD10524,10/29/2025 0:00,C0228,Kozhikode,Burger Hub,Pizza,1590.74,38,3.2,Delivered,Card
+FD10525,4/27/2025 0:00,C0173,Thiruvananthapuram,Green Bowl,Indian,505.95,42,4.7,Delivered,Card
+FD10526,4/24/2025 0:00,C0273,Thrissur,Green Bowl,Desserts,880.21,47,3.9,Delivered,Card
+FD10527,12/4/2025 0:00,C0226,Kannur,Dosa Point,Chinese,712.59,33,3.4,Delivered,UPI
+FD10528,2/22/2025 0:00,C0146,Thrissur,Cafe Aroma,Indian,318.45,48,4.7,Delivered,UPI
+FD10529,12/1/2025 0:00,C0006,Thiruvananthapuram,Tasty Treats,Indian,1706.44,43,4.4,Delivered,UPI
+FD10530,12/3/2025 0:00,C0096,Kottayam,Dragon Wok,Desserts,856.14,22,3.4,Delivered,UPI
+FD10531,8/7/2025 0:00,C0047,Kottayam,Tasty Treats,Indian,1279.76,57,5,Delivered,Card
+FD10532,3/2/2025 0:00,C0006,Kozhikode,Green Bowl,Pizza,1086.45,31,4.6,Delivered,UPI
+FD10533,2/26/2025 0:00,C0096,Thiruvananthapuram,Burger Hub,Indian,962.88,16,4.3,Delivered,Cash
+FD10534,4/14/2025 0:00,C0073,Kottayam,Pizza Corner,Indian,1155.85,24,5,Delivered,Card
+FD10535,7/30/2025 0:00,C0027,Thiruvananthapuram,Green Bowl,Healthy Food,1629.22,25,4.3,Delivered,Wallet
+FD10536,2/26/2025 0:00,C0110,Kannur,Spice Garden,Indian,1294.84,39,4,Delivered,Cash
+FD10537,6/16/2025 0:00,C0178,Thiruvananthapuram,Malabar Kitchen,Indian,1014.57,0,4,Cancelled,Wallet
+FD10538,2/12/2025 0:00,C0063,Kozhikode,Green Bowl,Fast Food,1203.91,34,4.5,Delivered,UPI
+FD10539,7/17/2025 0:00,C0096,Kottayam,Green Bowl,Healthy Food,1138.74,46,4.3,Delivered,UPI
+FD10540,1/8/2025 0:00,C0008,Kochi,Cafe Aroma,Chinese,847.64,42,4,Delivered,UPI
+FD10541,9/16/2025 0:00,C0018,Thiruvananthapuram,Grill House,Indian,1169.6,42,3.5,Delivered,Wallet
+FD10542,1/21/2025 0:00,C0056,Kochi,Dragon Wok,Desserts,865.2,43,4.1,Delivered,Card
+FD10543,3/13/2025 0:00,C0159,Kozhikode,Spice Garden,Pizza,1392.79,46,3.9,Delivered,UPI
+FD10544,3/5/2025 0:00,C0234,Thrissur,Green Bowl,Healthy Food,1747.77,11,3.5,Delivered,UPI
+FD10545,10/31/2025 0:00,C0276,Thiruvananthapuram,Dragon Wok,Pizza,1732.57,33,3.2,Delivered,UPI
+FD10546,1/20/2025 0:00,C0221,Kozhikode,Tasty Treats,Pizza,1498.84,10,4.8,Delivered,UPI
+FD10547,6/6/2025 0:00,C0216,Kottayam,Green Bowl,Chinese,1130.95,38,2.4,Delivered,Card
+FD10548,8/4/2025 0:00,C0328,Kannur,Green Bowl,Chinese,1378.88,38,4.2,Delivered,UPI
+FD10549,7/8/2025 0:00,C0090,Kochi,Green Bowl,Pizza,419.12,52,3.6,Delivered,Card
+FD10550,9/6/2025 0:00,C0280,Thrissur,Tasty Treats,Pizza,924.75,53,4.7,Delivered,Cash
+FD10551,10/21/2025 0:00,C0328,Kochi,Burger Hub,Desserts,552.27,41,3.7,Delivered,UPI
+FD10552,5/24/2025 0:00,C0199,Thrissur,Tasty Treats,Fast Food,125.87,31,4.6,Delivered,UPI
+FD10553,10/30/2025 0:00,C0295,Kannur,Pizza Corner,Chinese,1744.12,44,3.7,Delivered,Wallet
+FD10554,4/27/2025 0:00,C0049,Kottayam,Dosa Point,Fast Food,1571.27,31,4.2,Delivered,Cash
+FD10555,12/26/2025 0:00,C0308,Thiruvananthapuram,Cafe Aroma,Fast Food,983.01,38,4.5,Delivered,UPI
+FD10556,7/4/2025 0:00,C0198,Thiruvananthapuram,Tasty Treats,Chinese,546.98,51,3.6,Delivered,UPI
+FD10557,9/26/2025 0:00,C0078,Kottayam,Malabar Kitchen,Healthy Food,1284.2,31,4.8,Delivered,Card
+FD10558,11/16/2025 0:00,C0022,Kottayam,Grill House,Fast Food,850.47,48,3.3,Delivered,Card
+FD10559,10/17/2025 0:00,C0252,Thiruvananthapuram,Dosa Point,Indian,1469.63,0,4,Cancelled,Card
+FD10560,11/7/2025 0:00,C0151,Kochi,Green Bowl,Fast Food,1799.19,26,4.8,Delivered,Cash
+FD10561,7/15/2025 0:00,C0109,Kozhikode,Spice Garden,Fast Food,706.46,51,4.3,Delivered,Card
+FD10562,1/16/2025 0:00,C0137,Thrissur,Spice Garden,Desserts,530.6,47,5,Delivered,UPI
+FD10563,6/29/2025 0:00,C0347,Kozhikode,Pizza Corner,Chinese,569.2,39,3.6,Delivered,Card
+FD10564,3/8/2025 0:00,C0150,Kannur,Pizza Corner,Fast Food,276.82,28,3.3,Delivered,UPI
+FD10565,11/21/2025 0:00,C0028,Kottayam,Dragon Wok,Fast Food,782,27,3.5,Delivered,Cash
+FD10566,3/28/2025 0:00,C0098,Kottayam,Tasty Treats,Fast Food,149.27,0,4,Cancelled,Wallet
+FD10567,3/25/2025 0:00,C0051,Kochi,Grill House,Indian,312.18,45,4.3,Delivered,Wallet
+FD10568,4/2/2025 0:00,C0241,Kannur,Tasty Treats,Healthy Food,576.45,0,4,Cancelled,Cash
+FD10569,8/23/2025 0:00,C0281,Kottayam,Grill House,Desserts,388.57,44,3.3,Delivered,Cash
+FD10570,7/28/2025 0:00,C0295,Kozhikode,Tasty Treats,Fast Food,1350.03,22,4.8,Delivered,Card
+FD10571,12/13/2025 0:00,C0222,Thrissur,Malabar Kitchen,Fast Food,297.42,35,3.3,Delivered,Wallet
+FD10572,6/1/2025 0:00,C0269,Kottayam,Dragon Wok,Indian,1574.87,39,4.8,Delivered,Card
+FD10573,4/14/2025 0:00,C0147,Kannur,Green Bowl,Fast Food,491.47,70,5,Delivered,UPI
+FD10574,1/18/2025 0:00,C0220,Thrissur,Pizza Corner,Chinese,302.43,20,4.5,Delivered,UPI
+FD10575,1/3/2025 0:00,C0038,Kochi,Green Bowl,Pizza,136.98,0,4,Cancelled,Card
+FD10576,5/17/2025 0:00,C0189,Thrissur,Dosa Point,Indian,1321.54,40,3.7,Delivered,Card
+FD10577,12/4/2025 0:00,C0196,Kottayam,Malabar Kitchen,Pizza,551.12,43,2.8,Delivered,Card
+FD10578,7/11/2025 0:00,C0011,Kochi,Dragon Wok,Chinese,975.96,40,3.6,Delivered,Cash
+FD10579,11/23/2025 0:00,C0192,Kottayam,Grill House,Pizza,307.51,44,3.3,Delivered,UPI
+FD10580,2/7/2025 0:00,C0254,Thiruvananthapuram,Green Bowl,Fast Food,1775.3,36,3.1,Delivered,UPI
+FD10581,2/4/2025 0:00,C0129,Kannur,Pizza Corner,Indian,330.65,57,5,Delivered,Card
+FD10582,11/1/2025 0:00,C0191,Thrissur,Green Bowl,Fast Food,812.04,32,4.3,Delivered,UPI
+FD10583,2/8/2025 0:00,C0101,Thiruvananthapuram,Cafe Aroma,Healthy Food,1550.77,53,4.1,Delivered,Cash
+FD10584,1/19/2025 0:00,C0095,Kochi,Burger Hub,Fast Food,531.41,30,4,Delivered,Card
+FD10585,5/28/2025 0:00,C0046,Kochi,Grill House,Indian,568.51,37,4,Delivered,Card
+FD10586,12/4/2025 0:00,C0115,Kottayam,Green Bowl,Fast Food,1478.28,24,4.9,Delivered,UPI
+FD10587,9/9/2025 0:00,C0282,Kozhikode,Cafe Aroma,Chinese,579.21,44,4,Delivered,Card
+FD10588,2/6/2025 0:00,C0328,Kannur,Dragon Wok,Fast Food,124.82,57,4.2,Delivered,UPI
+FD10589,11/2/2025 0:00,C0223,Thiruvananthapuram,Dragon Wok,Fast Food,838.9,37,3.9,Delivered,UPI
+FD10590,11/4/2025 0:00,C0219,Kannur,Grill House,Indian,141.06,35,3.9,Delivered,UPI
+FD10591,10/20/2025 0:00,C0215,Kannur,Burger Hub,Fast Food,1648.45,24,3.3,Delivered,UPI
+FD10592,11/26/2025 0:00,C0167,Kochi,Tasty Treats,Pizza,1198.25,35,2.8,Delivered,Wallet
+FD10593,3/29/2025 0:00,C0149,Thrissur,Spice Garden,Pizza,1099.46,17,4.1,Delivered,Card
+FD10594,12/24/2025 0:00,C0218,Kannur,Pizza Corner,Indian,458.67,26,4.2,Delivered,UPI
+FD10595,4/28/2025 0:00,C0275,Thiruvananthapuram,Spice Garden,Chinese,1295.91,0,4,Cancelled,Card
+FD10596,10/20/2025 0:00,C0145,Kochi,Dosa Point,Chinese,1257.79,55,3.8,Delivered,Cash
+FD10597,7/31/2025 0:00,C0199,Kannur,Dosa Point,Indian,221.58,75,3.7,Delivered,Card
+FD10598,10/12/2025 0:00,C0165,Kozhikode,Dragon Wok,Chinese,1599.82,30,2.8,Delivered,Card
+FD10599,8/18/2025 0:00,C0100,Kochi,Burger Hub,Indian,1093.41,57,3.2,Delivered,Cash
+FD10600,8/23/2025 0:00,C0102,Kannur,Malabar Kitchen,Indian,1451.34,41,4.3,Delivered,UPI
+FD10601,8/13/2025 0:00,C0028,Kottayam,Dosa Point,Pizza,561.7,36,4.3,Delivered,UPI
+FD10602,10/12/2025 0:00,C0154,Kochi,Cafe Aroma,Indian,325.04,44,3.2,Delivered,Cash
+FD10603,9/27/2025 0:00,C0250,Thiruvananthapuram,Cafe Aroma,Pizza,1300.12,39,4.2,Delivered,Wallet
+FD10604,2/19/2025 0:00,C0240,Kochi,Spice Garden,Indian,1453.72,39,4.7,Delivered,Cash
+FD10605,10/29/2025 0:00,C0345,Kannur,Green Bowl,Fast Food,768.54,33,4.6,Delivered,UPI
+FD10606,7/15/2025 0:00,C0014,Kochi,Spice Garden,Chinese,159.8,20,4.2,Delivered,UPI
+FD10607,4/28/2025 0:00,C0267,Kottayam,Cafe Aroma,Healthy Food,1494.67,18,4,Delivered,Card
+FD10608,7/7/2025 0:00,C0279,Thrissur,Burger Hub,Pizza,466.24,0,4,Cancelled,UPI
+FD10609,12/19/2025 0:00,C0153,Thrissur,Cafe Aroma,Chinese,689.57,34,4.4,Delivered,Card
+FD10610,11/10/2025 0:00,C0100,Kottayam,Burger Hub,Fast Food,1175.43,30,4.3,Delivered,Cash
+FD10611,11/1/2025 0:00,C0125,Kannur,Spice Garden,Indian,287.92,38,4.5,Delivered,UPI
+FD10612,6/18/2025 0:00,C0239,Kochi,Cafe Aroma,Fast Food,240.95,48,4,Delivered,UPI
+FD10613,10/14/2025 0:00,C0302,Kochi,Green Bowl,Indian,163.18,40,4.6,Delivered,UPI
+FD10614,5/21/2025 0:00,C0225,Kochi,Green Bowl,Fast Food,1659.95,29,4.2,Delivered,UPI
+FD10615,9/8/2025 0:00,C0180,Kottayam,Dosa Point,Indian,643.12,54,4.4,Delivered,Card
+FD10616,8/22/2025 0:00,C0229,Thrissur,Pizza Corner,Healthy Food,1229.91,59,4.4,Delivered,Card
+FD10617,4/2/2025 0:00,C0025,Kochi,Dosa Point,Fast Food,1781.92,44,3.5,Delivered,UPI
+FD10618,4/8/2025 0:00,C0213,Thiruvananthapuram,Green Bowl,Fast Food,1244.68,51,2.7,Delivered,Cash
+FD10619,1/23/2025 0:00,C0015,Thrissur,Pizza Corner,Chinese,1002.16,54,4.9,Delivered,UPI
+FD10620,2/21/2025 0:00,C0336,Kottayam,Malabar Kitchen,Chinese,995.15,53,4.1,Delivered,UPI
+FD10621,6/8/2025 0:00,C0312,Kozhikode,Spice Garden,Indian,753.22,46,2.9,Delivered,Card
+FD10622,6/24/2025 0:00,C0178,Kannur,Malabar Kitchen,Desserts,1127.63,46,3.5,Delivered,Card
+FD10623,3/2/2025 0:00,C0131,Kannur,Tasty Treats,Healthy Food,1730.77,45,4.5,Delivered,Card
+FD10624,6/2/2025 0:00,C0257,Kottayam,Burger Hub,Indian,1443.91,24,4.1,Delivered,UPI
+FD10625,8/9/2025 0:00,C0224,Kozhikode,Burger Hub,Pizza,832.7,47,3.6,Delivered,Cash
+FD10626,3/26/2025 0:00,C0247,Kannur,Dosa Point,Chinese,678.51,0,4,Cancelled,UPI
+FD10627,5/4/2025 0:00,C0181,Kottayam,Green Bowl,Indian,1604.33,0,4,Cancelled,Wallet
+FD10628,5/15/2025 0:00,C0083,Thrissur,Burger Hub,Fast Food,348.12,55,3.3,Delivered,Cash
+FD10629,7/4/2025 0:00,C0026,Kozhikode,Dragon Wok,Indian,1547.3,49,4.1,Delivered,Wallet
+FD10630,5/14/2025 0:00,C0100,Kottayam,Dragon Wok,Indian,548.53,57,4.1,Delivered,UPI
+FD10631,9/26/2025 0:00,C0186,Thrissur,Spice Garden,Pizza,1322.26,34,4.4,Delivered,UPI
+FD10632,4/30/2025 0:00,C0149,Thiruvananthapuram,Pizza Corner,Indian,1474.45,23,4.8,Delivered,Card
+FD10633,6/8/2025 0:00,C0178,Kannur,Malabar Kitchen,Healthy Food,921.35,35,4.2,Delivered,UPI
+FD10634,5/19/2025 0:00,C0098,Kochi,Dragon Wok,Pizza,443.04,39,4.4,Delivered,Cash
+FD10635,3/8/2025 0:00,C0329,Kottayam,Spice Garden,Healthy Food,1539.21,39,3.9,Delivered,Cash
+FD10636,9/8/2025 0:00,C0129,Thrissur,Cafe Aroma,Fast Food,737.41,0,4,Cancelled,Wallet
+FD10637,3/27/2025 0:00,C0297,Thrissur,Malabar Kitchen,Healthy Food,658.74,33,4.2,Delivered,UPI
+FD10638,4/19/2025 0:00,C0137,Kochi,Burger Hub,Chinese,976.83,43,4.1,Delivered,Wallet
+FD10639,10/17/2025 0:00,C0156,Kozhikode,Cafe Aroma,Fast Food,850.94,0,4,Cancelled,UPI
+FD10640,12/13/2025 0:00,C0212,Kannur,Spice Garden,Fast Food,1267.53,44,4.4,Delivered,UPI
+FD10641,9/2/2025 0:00,C0093,Thiruvananthapuram,Burger Hub,Desserts,350.49,38,4.1,Delivered,Cash
+FD10642,12/1/2025 0:00,C0077,Kottayam,Grill House,Indian,851.96,28,3.7,Delivered,UPI
+FD10643,11/8/2025 0:00,C0133,Kannur,Tasty Treats,Fast Food,1618.06,35,4.1,Delivered,Wallet
+FD10644,6/25/2025 0:00,C0282,Kannur,Green Bowl,Pizza,180.59,36,4.1,Delivered,Card
+FD10645,10/9/2025 0:00,C0051,Thrissur,Dosa Point,Chinese,888.33,34,4.2,Delivered,Wallet
+FD10646,4/30/2025 0:00,C0154,Thiruvananthapuram,Dosa Point,Healthy Food,1229.69,0,4,Cancelled,Wallet
+FD10647,6/18/2025 0:00,C0236,Kottayam,Dosa Point,Chinese,1611.35,37,3.7,Delivered,Cash
+FD10648,7/15/2025 0:00,C0248,Kozhikode,Spice Garden,Indian,1117.56,35,4.4,Delivered,UPI
+FD10649,12/17/2025 0:00,C0153,Thrissur,Tasty Treats,Fast Food,1505.13,11,5,Delivered,Card
+FD10650,11/6/2025 0:00,C0029,Kottayam,Pizza Corner,Chinese,494.12,26,4.3,Delivered,UPI
+FD10651,6/28/2025 0:00,C0006,Kottayam,Cafe Aroma,Indian,712.72,35,5,Delivered,Card
+FD10652,8/27/2025 0:00,C0165,Thiruvananthapuram,Tasty Treats,Indian,1702.78,29,3.9,Delivered,Cash
+FD10653,3/15/2025 0:00,C0284,Kottayam,Burger Hub,Indian,1608.44,56,4.1,Delivered,Cash
+FD10654,10/21/2025 0:00,C0010,Thrissur,Cafe Aroma,Pizza,1057.36,36,3.6,Delivered,UPI
+FD10655,7/21/2025 0:00,C0311,Kannur,Pizza Corner,Healthy Food,918.82,55,3.6,Delivered,UPI
+FD10656,7/14/2025 0:00,C0237,Thrissur,Pizza Corner,Fast Food,877.79,39,4.2,Delivered,UPI
+FD10657,10/7/2025 0:00,C0003,Kannur,Grill House,Indian,218.77,38,4.6,Delivered,UPI
+FD10658,8/20/2025 0:00,C0121,Kannur,Dragon Wok,Fast Food,1619.19,37,4.3,Delivered,UPI
+FD10659,1/27/2025 0:00,C0078,Kannur,Cafe Aroma,Healthy Food,1494.49,38,4.9,Delivered,UPI
+FD10660,4/16/2025 0:00,C0333,Kottayam,Dosa Point,Pizza,886.5,60,3.7,Delivered,UPI
+FD10661,3/6/2025 0:00,C0195,Thrissur,Grill House,Chinese,589.46,10,4.2,Delivered,Cash
+FD10662,9/26/2025 0:00,C0114,Kochi,Burger Hub,Indian,696.11,12,5,Delivered,UPI
+FD10663,1/13/2025 0:00,C0098,Kozhikode,Tasty Treats,Desserts,326.91,31,4.4,Delivered,Card
+FD10664,3/15/2025 0:00,C0198,Kozhikode,Pizza Corner,Healthy Food,1332.61,38,3.6,Delivered,UPI
+FD10665,8/7/2025 0:00,C0002,Kottayam,Malabar Kitchen,Indian,1055.21,0,4,Cancelled,Cash
+FD10666,9/11/2025 0:00,C0091,Thrissur,Pizza Corner,Healthy Food,513.29,44,3.4,Delivered,UPI
+FD10667,7/3/2025 0:00,C0058,Kozhikode,Pizza Corner,Indian,1166.65,0,4,Cancelled,Cash
+FD10668,11/11/2025 0:00,C0218,Kochi,Green Bowl,Indian,1765.11,51,3.7,Delivered,Cash
+FD10669,12/2/2025 0:00,C0235,Kottayam,Grill House,Pizza,325.62,51,4,Delivered,Cash
+FD10670,2/18/2025 0:00,C0164,Kozhikode,Dosa Point,Fast Food,890.25,0,4,Cancelled,UPI
+FD10671,12/14/2025 0:00,C0050,Kochi,Malabar Kitchen,Chinese,950.19,51,4.4,Delivered,Cash
+FD10672,8/13/2025 0:00,C0130,Thiruvananthapuram,Green Bowl,Desserts,400.22,42,3.5,Delivered,UPI
+FD10673,8/21/2025 0:00,C0296,Kannur,Tasty Treats,Healthy Food,1013.05,31,3.4,Delivered,UPI
+FD10674,2/4/2025 0:00,C0072,Kochi,Pizza Corner,Indian,1138.04,47,4.1,Delivered,UPI
+FD10675,8/15/2025 0:00,C0058,Kozhikode,Tasty Treats,Fast Food,384.34,39,4.4,Delivered,Cash
+FD10676,9/22/2025 0:00,C0040,Thrissur,Dosa Point,Pizza,379.94,38,4.3,Delivered,UPI
+FD10677,7/31/2025 0:00,C0286,Kochi,Pizza Corner,Fast Food,1558.67,57,3.3,Delivered,Card
+FD10678,1/31/2025 0:00,C0042,Kochi,Tasty Treats,Desserts,643.13,10,4.8,Delivered,UPI
+FD10679,7/10/2025 0:00,C0204,Kannur,Dragon Wok,Pizza,1178.96,20,3.8,Delivered,UPI
+FD10680,12/8/2025 0:00,C0350,Thrissur,Tasty Treats,Indian,1172.98,23,3.9,Delivered,UPI
+FD10681,9/22/2025 0:00,C0225,Thiruvananthapuram,Pizza Corner,Indian,1529.81,33,3.5,Delivered,UPI
+FD10682,2/20/2025 0:00,C0145,Thiruvananthapuram,Tasty Treats,Healthy Food,1363.02,35,4.9,Delivered,Cash
+FD10683,12/17/2025 0:00,C0073,Kozhikode,Dragon Wok,Desserts,1532.17,18,4.7,Delivered,Card
+FD10684,12/16/2025 0:00,C0001,Kottayam,Pizza Corner,Indian,1170.36,25,4.6,Delivered,Card
+FD10685,3/3/2025 0:00,C0055,Kottayam,Tasty Treats,Indian,875.09,27,5,Delivered,UPI
+FD10686,10/20/2025 0:00,C0334,Thiruvananthapuram,Dosa Point,Pizza,781.19,70,5,Delivered,UPI
+FD10687,5/29/2025 0:00,C0051,Kottayam,Malabar Kitchen,Indian,756.77,61,2.7,Delivered,Card
+FD10688,8/5/2025 0:00,C0007,Kannur,Malabar Kitchen,Indian,822.9,33,3.6,Delivered,UPI
+FD10689,6/12/2025 0:00,C0286,Thiruvananthapuram,Cafe Aroma,Healthy Food,337.24,33,3.7,Delivered,UPI
+FD10690,10/13/2025 0:00,C0147,Kochi,Malabar Kitchen,Healthy Food,832.25,23,3.7,Delivered,Card
+FD10691,12/30/2025 0:00,C0125,Kannur,Tasty Treats,Healthy Food,774.27,13,3.7,Delivered,UPI
+FD10692,10/18/2025 0:00,C0252,Thrissur,Burger Hub,Pizza,178.08,36,3.9,Delivered,UPI
+FD10693,12/6/2025 0:00,C0184,Kottayam,Grill House,Chinese,582.22,25,3.4,Delivered,UPI
+FD10694,12/12/2025 0:00,C0321,Thiruvananthapuram,Tasty Treats,Desserts,1383.2,37,4.3,Delivered,Cash
+FD10695,2/2/2025 0:00,C0164,Thiruvananthapuram,Dragon Wok,Chinese,1090.95,17,4.3,Delivered,UPI
+FD10696,4/3/2025 0:00,C0250,Thiruvananthapuram,Dosa Point,Indian,1474.36,28,4.5,Delivered,Cash
+FD10697,9/21/2025 0:00,C0308,Thiruvananthapuram,Malabar Kitchen,Healthy Food,1031.72,40,4.4,Delivered,UPI
+FD10698,8/4/2025 0:00,C0163,Kozhikode,Malabar Kitchen,Pizza,1554.86,43,4.4,Delivered,UPI
+FD10699,1/19/2025 0:00,C0100,Kochi,Dragon Wok,Healthy Food,1457.39,43,4,Delivered,UPI
+FD10700,2/4/2025 0:00,C0342,Kannur,Cafe Aroma,Indian,285.12,21,5,Delivered,Card
+FD10701,7/9/2025 0:00,C0080,Thrissur,Burger Hub,Desserts,1761.37,49,4.1,Delivered,UPI
+FD10702,8/13/2025 0:00,C0014,Kannur,Cafe Aroma,Fast Food,144.78,0,4,Cancelled,Card
+FD10703,3/3/2025 0:00,C0203,Thrissur,Cafe Aroma,Pizza,1122.69,46,3.3,Delivered,UPI
+FD10704,3/4/2025 0:00,C0346,Thiruvananthapuram,Burger Hub,Desserts,1451.42,38,2.9,Delivered,UPI
+FD10705,2/17/2025 0:00,C0031,Thrissur,Burger Hub,Chinese,677.58,20,4.3,Delivered,UPI
+FD10706,7/26/2025 0:00,C0298,Kochi,Dosa Point,Pizza,1125.6,34,4,Delivered,Cash
+FD10707,1/3/2025 0:00,C0291,Kottayam,Cafe Aroma,Fast Food,728.37,43,3.7,Delivered,UPI
+FD10708,7/28/2025 0:00,C0326,Kottayam,Malabar Kitchen,Pizza,221.83,46,5,Delivered,Card
+FD10709,6/23/2025 0:00,C0148,Kochi,Dosa Point,Healthy Food,134.22,36,4.4,Delivered,Card
+FD10710,6/20/2025 0:00,C0090,Thrissur,Grill House,Pizza,279.37,58,4.3,Delivered,Card
+FD10711,9/5/2025 0:00,C0180,Thrissur,Malabar Kitchen,Indian,285.33,51,3.3,Delivered,Cash
+FD10712,7/10/2025 0:00,C0050,Thiruvananthapuram,Pizza Corner,Indian,1146.29,35,3.5,Delivered,Cash
+FD10713,9/23/2025 0:00,C0295,Kochi,Grill House,Desserts,1003.45,48,4,Delivered,Cash
+FD10714,10/6/2025 0:00,C0233,Kottayam,Pizza Corner,Desserts,885.18,63,3.9,Delivered,UPI
+FD10715,12/2/2025 0:00,C0170,Thiruvananthapuram,Green Bowl,Desserts,1282.43,63,2.6,Delivered,Card
+FD10716,10/19/2025 0:00,C0181,Thrissur,Green Bowl,Indian,148.27,0,4,Cancelled,Card
+FD10717,7/8/2025 0:00,C0250,Thiruvananthapuram,Tasty Treats,Chinese,575.25,26,4.2,Delivered,UPI
+FD10718,6/29/2025 0:00,C0184,Thrissur,Pizza Corner,Pizza,1426.02,57,3.7,Delivered,Card
+FD10719,3/28/2025 0:00,C0294,Kochi,Dosa Point,Pizza,1648.76,24,3.7,Delivered,Card
+FD10720,8/7/2025 0:00,C0324,Kozhikode,Dosa Point,Indian,856.41,21,3.9,Delivered,UPI
+FD10721,2/20/2025 0:00,C0333,Thrissur,Pizza Corner,Fast Food,256.89,32,4,Delivered,Card
+FD10722,12/6/2025 0:00,C0218,Kozhikode,Green Bowl,Indian,1461.86,43,4.1,Delivered,UPI
+FD10723,11/5/2025 0:00,C0260,Thrissur,Spice Garden,Fast Food,1607.09,37,4.5,Delivered,UPI
+FD10724,2/13/2025 0:00,C0109,Thiruvananthapuram,Pizza Corner,Indian,814.95,30,4.9,Delivered,UPI
+FD10725,10/14/2025 0:00,C0014,Kozhikode,Grill House,Indian,528.84,29,4,Delivered,Cash
+FD10726,2/12/2025 0:00,C0141,Kottayam,Tasty Treats,Indian,193.87,29,3.9,Delivered,UPI
+FD10727,9/21/2025 0:00,C0306,Kozhikode,Dosa Point,Desserts,1113.02,27,4.5,Delivered,Wallet
+FD10728,2/2/2025 0:00,C0047,Kochi,Cafe Aroma,Pizza,1648.58,68,4.1,Delivered,UPI
+FD10729,6/28/2025 0:00,C0191,Kannur,Dragon Wok,Desserts,1258.85,42,3.7,Delivered,UPI
+FD10730,8/29/2025 0:00,C0068,Kottayam,Dragon Wok,Fast Food,652.98,50,4.4,Delivered,Cash
+FD10731,9/24/2025 0:00,C0151,Kottayam,Dragon Wok,Chinese,1200.05,32,4.8,Delivered,UPI
+FD10732,6/2/2025 0:00,C0051,Kottayam,Green Bowl,Chinese,1517.87,36,4.9,Delivered,Card
+FD10733,12/3/2025 0:00,C0258,Kottayam,Dosa Point,Fast Food,919.39,29,5,Delivered,UPI
+FD10734,10/10/2025 0:00,C0284,Kottayam,Pizza Corner,Chinese,1497.18,0,4,Cancelled,Wallet
+FD10735,3/18/2025 0:00,C0266,Thrissur,Cafe Aroma,Pizza,778.41,20,4.3,Delivered,Cash
+FD10736,9/2/2025 0:00,C0247,Kochi,Burger Hub,Healthy Food,705.49,0,4,Cancelled,UPI
+FD10737,9/24/2025 0:00,C0083,Thrissur,Cafe Aroma,Healthy Food,1099.42,10,4.3,Delivered,UPI
+FD10738,5/2/2025 0:00,C0186,Thiruvananthapuram,Cafe Aroma,Indian,900.67,22,3.8,Delivered,UPI
+FD10739,9/27/2025 0:00,C0037,Kottayam,Burger Hub,Fast Food,1761.55,55,2.9,Delivered,Wallet
+FD10740,11/24/2025 0:00,C0132,Kozhikode,Dragon Wok,Indian,987.53,37,4.1,Delivered,Cash
+FD10741,10/26/2025 0:00,C0178,Kannur,Grill House,Indian,767.09,55,3.4,Delivered,UPI
+FD10742,10/6/2025 0:00,C0234,Thrissur,Tasty Treats,Pizza,783.49,43,4.1,Delivered,UPI
+FD10743,8/20/2025 0:00,C0034,Thrissur,Malabar Kitchen,Fast Food,1040.54,48,3.4,Delivered,Card
+FD10744,4/9/2025 0:00,C0285,Kannur,Cafe Aroma,Pizza,716.25,26,3.5,Delivered,UPI
+FD10745,10/18/2025 0:00,C0161,Kozhikode,Tasty Treats,Indian,1334.48,45,4.1,Delivered,Card
+FD10746,5/13/2025 0:00,C0309,Kozhikode,Burger Hub,Desserts,759.51,47,4.1,Delivered,Card
+FD10747,7/14/2025 0:00,C0185,Kozhikode,Pizza Corner,Desserts,765.36,31,4.5,Delivered,UPI
+FD10748,4/25/2025 0:00,C0192,Kannur,Dosa Point,Fast Food,1156.52,45,5,Delivered,Cash
+FD10749,4/25/2025 0:00,C0243,Kottayam,Green Bowl,Healthy Food,222.22,45,4.2,Delivered,UPI
+FD10750,2/27/2025 0:00,C0287,Kochi,Pizza Corner,Indian,1221,31,4.5,Delivered,UPI
+FD10751,12/17/2025 0:00,C0056,Kozhikode,Dragon Wok,Pizza,968.35,23,3.5,Delivered,Wallet
+FD10752,2/23/2025 0:00,C0179,Kozhikode,Burger Hub,Healthy Food,881.08,23,3.4,Delivered,Cash
+FD10753,2/1/2025 0:00,C0011,Thrissur,Pizza Corner,Healthy Food,1328.35,39,5,Delivered,Card
+FD10754,12/8/2025 0:00,C0167,Kochi,Green Bowl,Healthy Food,1393.87,42,3.4,Delivered,Cash
+FD10755,7/22/2025 0:00,C0285,Kottayam,Spice Garden,Fast Food,1541.72,28,3.5,Delivered,UPI
+FD10756,6/9/2025 0:00,C0303,Kottayam,Malabar Kitchen,Healthy Food,749.67,38,4,Delivered,Card
+FD10757,9/27/2025 0:00,C0100,Thiruvananthapuram,Grill House,Pizza,669.42,45,3.9,Delivered,Cash
+FD10758,5/20/2025 0:00,C0136,Kochi,Grill House,Indian,1320.09,46,3.4,Delivered,UPI
+FD10759,2/16/2025 0:00,C0194,Thrissur,Cafe Aroma,Indian,1097.43,58,3.6,Delivered,UPI
+FD10760,9/24/2025 0:00,C0139,Thiruvananthapuram,Malabar Kitchen,Pizza,1181.43,55,4.7,Delivered,Cash
+FD10761,3/6/2025 0:00,C0063,Kannur,Spice Garden,Fast Food,1053.28,0,4,Cancelled,Card
+FD10762,7/21/2025 0:00,C0107,Kottayam,Cafe Aroma,Fast Food,1418.12,60,2.9,Delivered,UPI
+FD10763,12/13/2025 0:00,C0142,Kannur,Malabar Kitchen,Desserts,439.27,31,4.8,Delivered,Card
+FD10764,12/8/2025 0:00,C0182,Thrissur,Dragon Wok,Pizza,1053.6,52,4.2,Delivered,UPI
+FD10765,5/12/2025 0:00,C0323,Kannur,Burger Hub,Chinese,385.61,39,3.6,Delivered,UPI
+FD10766,10/12/2025 0:00,C0191,Kochi,Dosa Point,Chinese,804.18,0,4,Cancelled,UPI
+FD10767,8/12/2025 0:00,C0136,Thiruvananthapuram,Tasty Treats,Fast Food,1235.51,14,3.9,Delivered,Card
+FD10768,6/24/2025 0:00,C0232,Kochi,Grill House,Pizza,948.36,36,4.1,Delivered,UPI
+FD10769,2/21/2025 0:00,C0271,Kottayam,Burger Hub,Fast Food,757.71,0,4,Cancelled,Cash
+FD10770,5/18/2025 0:00,C0151,Thrissur,Green Bowl,Fast Food,1606.75,51,3.2,Delivered,UPI
+FD10771,8/26/2025 0:00,C0172,Thiruvananthapuram,Grill House,Pizza,1418.35,58,3.8,Delivered,Cash
+FD10772,12/27/2025 0:00,C0077,Thiruvananthapuram,Malabar Kitchen,Pizza,1004.17,28,4.6,Delivered,Card
+FD10773,1/2/2025 0:00,C0303,Thrissur,Dosa Point,Healthy Food,1716.09,42,2.5,Delivered,UPI
+FD10774,9/19/2025 0:00,C0304,Thiruvananthapuram,Burger Hub,Indian,832.93,29,4,Delivered,Wallet
+FD10775,11/5/2025 0:00,C0062,Thrissur,Dragon Wok,Pizza,1443.96,30,3.4,Delivered,UPI
+FD10776,12/14/2025 0:00,C0122,Thrissur,Pizza Corner,Fast Food,402.13,0,4,Cancelled,UPI
+FD10777,6/4/2025 0:00,C0096,Thiruvananthapuram,Tasty Treats,Indian,600.13,0,4,Cancelled,Cash
+FD10778,2/13/2025 0:00,C0324,Thiruvananthapuram,Cafe Aroma,Pizza,687.98,61,4.5,Delivered,Card
+FD10779,4/9/2025 0:00,C0023,Kozhikode,Dosa Point,Pizza,297.78,32,4.5,Delivered,UPI
+FD10780,11/7/2025 0:00,C0073,Thrissur,Green Bowl,Fast Food,963.03,51,2.4,Delivered,Cash
+FD10781,11/17/2025 0:00,C0111,Thiruvananthapuram,Burger Hub,Healthy Food,443,39,3.5,Delivered,UPI
+FD10782,8/21/2025 0:00,C0197,Kozhikode,Malabar Kitchen,Chinese,1185.43,48,4,Delivered,Cash
+FD10783,2/14/2025 0:00,C0088,Thrissur,Cafe Aroma,Indian,439.36,32,4,Delivered,Cash
+FD10784,2/14/2025 0:00,C0188,Thiruvananthapuram,Pizza Corner,Chinese,327.49,37,4.4,Delivered,Wallet
+FD10785,6/24/2025 0:00,C0262,Thrissur,Dosa Point,Chinese,1748.07,36,4.6,Delivered,UPI
+FD10786,8/3/2025 0:00,C0291,Kochi,Green Bowl,Pizza,1225.84,27,4.6,Delivered,Cash
+FD10787,1/12/2025 0:00,C0035,Kochi,Malabar Kitchen,Healthy Food,1693.24,47,3.8,Delivered,Cash
+FD10788,9/8/2025 0:00,C0049,Thiruvananthapuram,Dragon Wok,Pizza,943.01,46,2.8,Delivered,UPI
+FD10789,7/18/2025 0:00,C0034,Thiruvananthapuram,Malabar Kitchen,Indian,176.12,46,3.7,Delivered,UPI
+FD10790,1/5/2025 0:00,C0319,Kochi,Pizza Corner,Chinese,1084.94,58,4.1,Delivered,Wallet
+FD10791,2/4/2025 0:00,C0229,Kannur,Tasty Treats,Indian,1057.99,57,3.1,Delivered,UPI
+FD10792,6/15/2025 0:00,C0186,Thiruvananthapuram,Dragon Wok,Pizza,145.16,33,4.5,Delivered,Card
+FD10793,9/21/2025 0:00,C0277,Kottayam,Cafe Aroma,Indian,1566.89,43,4.6,Delivered,UPI
+FD10794,10/29/2025 0:00,C0206,Kannur,Dosa Point,Fast Food,1161.55,30,4.2,Delivered,Card
+FD10795,6/7/2025 0:00,C0083,Kottayam,Dosa Point,Healthy Food,1371.08,38,2.1,Delivered,UPI
+FD10796,4/18/2025 0:00,C0179,Kottayam,Dragon Wok,Pizza,949.79,0,4,Cancelled,Wallet
+FD10797,12/20/2025 0:00,C0247,Kochi,Pizza Corner,Chinese,1158.92,59,5,Delivered,Cash
+FD10798,6/17/2025 0:00,C0013,Kozhikode,Pizza Corner,Chinese,552.55,43,3.6,Delivered,UPI
+FD10799,4/26/2025 0:00,C0213,Kottayam,Green Bowl,Pizza,1755.91,35,2.8,Delivered,Cash
+FD10800,6/11/2025 0:00,C0174,Thrissur,Dosa Point,Fast Food,793.21,54,4.7,Delivered,Cash
+FD10801,1/5/2025 0:00,C0025,Kochi,Dosa Point,Indian,392.71,10,4.4,Delivered,UPI
+FD10802,4/21/2025 0:00,C0093,Thrissur,Burger Hub,Healthy Food,213.94,12,5,Delivered,UPI
+FD10803,7/8/2025 0:00,C0157,Kottayam,Dragon Wok,Fast Food,1188.77,48,4.1,Delivered,Card
+FD10804,12/2/2025 0:00,C0120,Kottayam,Malabar Kitchen,Fast Food,1772.08,39,4.4,Delivered,Card
+FD10805,9/27/2025 0:00,C0102,Kozhikode,Cafe Aroma,Indian,1624.93,41,4.3,Delivered,UPI
+FD10806,10/13/2025 0:00,C0228,Thiruvananthapuram,Dragon Wok,Chinese,1299.54,21,4.7,Delivered,Card
+FD10807,7/18/2025 0:00,C0142,Thiruvananthapuram,Grill House,Chinese,1784.2,38,5,Delivered,UPI
+FD10808,2/10/2025 0:00,C0175,Thiruvananthapuram,Dosa Point,Indian,1334.35,64,4.4,Delivered,UPI
+FD10809,5/23/2025 0:00,C0280,Kozhikode,Tasty Treats,Fast Food,689.94,49,2.9,Delivered,Cash
+FD10810,12/30/2025 0:00,C0033,Thiruvananthapuram,Burger Hub,Fast Food,1130.05,40,4.3,Delivered,UPI
+FD10811,1/17/2025 0:00,C0126,Kozhikode,Malabar Kitchen,Healthy Food,254.01,32,4.9,Delivered,UPI
+FD10812,11/17/2025 0:00,C0026,Kochi,Cafe Aroma,Desserts,492.43,33,4.9,Delivered,Cash
+FD10813,9/7/2025 0:00,C0325,Thiruvananthapuram,Malabar Kitchen,Indian,821.47,10,4.1,Delivered,UPI
+FD10814,4/14/2025 0:00,C0065,Thiruvananthapuram,Spice Garden,Indian,459.06,41,4.8,Delivered,UPI
+FD10815,10/11/2025 0:00,C0287,Kochi,Pizza Corner,Pizza,1721.88,49,4.5,Delivered,Card
+FD10816,11/2/2025 0:00,C0067,Kannur,Tasty Treats,Desserts,1792.6,18,5,Delivered,Cash
+FD10817,1/16/2025 0:00,C0114,Kottayam,Dosa Point,Healthy Food,743.17,29,3.7,Delivered,Card
+FD10818,2/8/2025 0:00,C0213,Kannur,Grill House,Indian,1311.5,23,3.9,Delivered,Cash
+FD10819,8/31/2025 0:00,C0291,Thrissur,Grill House,Indian,805.05,25,4,Delivered,Cash
+FD10820,12/31/2025 0:00,C0063,Kochi,Tasty Treats,Indian,354.38,39,3.7,Delivered,UPI
+FD10821,1/9/2025 0:00,C0075,Kannur,Tasty Treats,Healthy Food,686.04,11,3.8,Delivered,Card
+FD10822,8/31/2025 0:00,C0309,Kozhikode,Cafe Aroma,Fast Food,512.06,46,2.2,Delivered,UPI
+FD10823,2/19/2025 0:00,C0113,Kottayam,Spice Garden,Fast Food,671.17,48,3.7,Delivered,UPI
+FD10824,8/26/2025 0:00,C0074,Kozhikode,Tasty Treats,Fast Food,481.24,35,4.3,Delivered,Card
+FD10825,8/16/2025 0:00,C0261,Kozhikode,Green Bowl,Indian,308.74,10,4.1,Delivered,Card
+FD10826,2/3/2025 0:00,C0032,Kozhikode,Dragon Wok,Fast Food,485.28,25,5,Delivered,Cash
+FD10827,9/6/2025 0:00,C0304,Thiruvananthapuram,Cafe Aroma,Indian,1641.67,54,3.9,Delivered,UPI
+FD10828,11/24/2025 0:00,C0307,Thrissur,Dosa Point,Fast Food,263.17,10,5,Delivered,UPI
+FD10829,11/12/2025 0:00,C0300,Kottayam,Dosa Point,Pizza,665.59,33,4.3,Delivered,Cash
+FD10830,1/11/2025 0:00,C0104,Kochi,Dosa Point,Pizza,1007.8,23,4.8,Delivered,Card
+FD10831,3/31/2025 0:00,C0040,Kochi,Tasty Treats,Chinese,715.58,48,4.1,Delivered,UPI
+FD10832,3/29/2025 0:00,C0149,Kannur,Pizza Corner,Healthy Food,989.58,29,5,Delivered,UPI
+FD10833,6/15/2025 0:00,C0118,Thrissur,Pizza Corner,Pizza,192.95,43,4,Delivered,UPI
+FD10834,2/22/2025 0:00,C0336,Kannur,Dragon Wok,Indian,1209.6,45,4.3,Delivered,Cash
+FD10835,11/8/2025 0:00,C0222,Thrissur,Dosa Point,Indian,1066.64,62,4,Delivered,Cash
+FD10836,10/11/2025 0:00,C0331,Thrissur,Pizza Corner,Fast Food,1264.02,35,3.9,Delivered,UPI
+FD10837,10/23/2025 0:00,C0263,unknown,Cafe Aroma,Chinese,1072.99,43,4.3,Delivered,UPI
+FD10838,3/14/2025 0:00,C0251,Thrissur,Grill House,Indian,855.68,19,5,Delivered,UPI
+FD10839,1/6/2025 0:00,C0040,Thiruvananthapuram,Dosa Point,Indian,708.24,53,3.7,Delivered,UPI
+FD10840,11/29/2025 0:00,C0025,Thrissur,Pizza Corner,Indian,500.41,28,4.5,Delivered,Cash
+FD10841,4/16/2025 0:00,C0017,Thiruvananthapuram,Grill House,Fast Food,960.11,31,5,Delivered,UPI
+FD10842,8/28/2025 0:00,C0208,Kozhikode,Pizza Corner,Fast Food,163.77,38,4.8,Delivered,Cash
+FD10843,11/28/2025 0:00,C0071,Kottayam,Green Bowl,Indian,671.44,18,4.3,Delivered,Card
+FD10844,1/14/2025 0:00,C0347,Kochi,Cafe Aroma,Pizza,1258.83,41,2.5,Delivered,Wallet
+FD10845,1/2/2025 0:00,C0047,Kottayam,Tasty Treats,Chinese,302.64,0,4,Cancelled,Wallet
+FD10846,1/2/2025 0:00,C0332,Thrissur,Pizza Corner,Chinese,225.66,42,2.6,Delivered,UPI
+FD10847,2/27/2025 0:00,C0234,Thiruvananthapuram,Spice Garden,Indian,1215.66,17,5,Delivered,UPI
+FD10848,1/19/2025 0:00,C0038,Kochi,Malabar Kitchen,Pizza,788.26,0,4,Cancelled,UPI
+FD10849,10/27/2025 0:00,C0021,Kottayam,Dosa Point,Desserts,1467.07,48,4.6,Delivered,Card
+FD10850,8/10/2025 0:00,C0139,Kottayam,Dragon Wok,Fast Food,1694.68,14,3.8,Delivered,UPI
+FD10851,12/24/2025 0:00,C0119,Kottayam,Pizza Corner,Indian,1727.83,24,3.2,Delivered,UPI
+FD10852,10/20/2025 0:00,C0111,Kozhikode,Burger Hub,Indian,835,49,4.1,Delivered,UPI
+FD10853,12/18/2025 0:00,C0185,Thrissur,Dragon Wok,Indian,564.07,0,4,Cancelled,UPI
+FD10854,3/29/2025 0:00,C0046,Kozhikode,Burger Hub,Healthy Food,1142.47,43,3.7,Delivered,Card
+FD10855,4/16/2025 0:00,C0046,Kozhikode,Spice Garden,Indian,1175.36,62,3.8,Delivered,Cash
+FD10856,11/7/2025 0:00,C0244,Thiruvananthapuram,Green Bowl,Desserts,1165.54,44,5,Delivered,Cash
+FD10857,3/31/2025 0:00,C0347,Thiruvananthapuram,Tasty Treats,Fast Food,660.59,47,4.5,Delivered,Card
+FD10858,1/21/2025 0:00,C0096,Kannur,Pizza Corner,Fast Food,227.1,0,4,Cancelled,UPI
+FD10859,9/2/2025 0:00,C0327,Thrissur,Pizza Corner,Healthy Food,472.81,35,4.6,Delivered,UPI
+FD10860,10/20/2025 0:00,C0121,Thiruvananthapuram,Pizza Corner,Indian,379.42,28,5,Delivered,UPI
+FD10861,12/20/2025 0:00,C0118,Kannur,Malabar Kitchen,Pizza,328.15,0,4,Cancelled,Cash
+FD10862,12/5/2025 0:00,C0032,Kochi,Spice Garden,Indian,1676.16,44,2.7,Delivered,Cash
+FD10863,2/13/2025 0:00,C0149,Thrissur,Spice Garden,Healthy Food,143.26,31,4,Delivered,UPI
+FD10864,10/9/2025 0:00,C0175,Kochi,Malabar Kitchen,Fast Food,1131.12,25,4.7,Delivered,Wallet
+FD10865,11/5/2025 0:00,C0233,Kozhikode,Spice Garden,Indian,1711.76,68,3.1,Delivered,UPI
+FD10866,9/12/2025 0:00,C0056,Thrissur,Malabar Kitchen,Healthy Food,724.89,42,3.9,Delivered,UPI
+FD10867,10/27/2025 0:00,C0067,Kannur,Tasty Treats,Indian,1005.52,28,3.7,Delivered,Cash
+FD10868,11/2/2025 0:00,C0152,Kannur,Spice Garden,Indian,1288.92,50,4.9,Delivered,Wallet
+FD10869,6/12/2025 0:00,C0025,Kannur,Dosa Point,Healthy Food,652.85,37,4.6,Delivered,Cash
+FD10870,1/15/2025 0:00,C0051,Thiruvananthapuram,Dosa Point,Fast Food,922.46,35,4.5,Delivered,Wallet
+FD10871,6/16/2025 0:00,C0221,Kochi,Tasty Treats,Healthy Food,1492.73,45,4.4,Delivered,UPI
+FD10872,3/15/2025 0:00,C0334,Kannur,Dosa Point,Fast Food,1372.2,21,4.2,Delivered,Cash
+FD10873,2/11/2025 0:00,C0201,Kannur,Cafe Aroma,Fast Food,1478.2,43,4.1,Delivered,Card
+FD10874,2/15/2025 0:00,C0051,Thiruvananthapuram,Spice Garden,Chinese,1778.73,63,3,Delivered,Cash
+FD10875,9/12/2025 0:00,C0347,Kochi,Burger Hub,Indian,742.15,44,2.6,Delivered,UPI
+FD10876,7/4/2025 0:00,C0183,Thrissur,Malabar Kitchen,Desserts,1375.11,33,4.2,Delivered,Wallet
+FD10877,7/17/2025 0:00,C0251,Kochi,Dosa Point,Indian,1132.68,31,4.4,Delivered,UPI
+FD10878,9/29/2025 0:00,C0069,Kochi,Cafe Aroma,Fast Food,1239.9,33,4.9,Delivered,UPI
+FD10879,7/20/2025 0:00,C0203,Kannur,Grill House,Indian,1362.99,35,5,Delivered,Card
+FD10880,8/18/2025 0:00,C0027,Kozhikode,Tasty Treats,Indian,1379.55,33,5,Delivered,Card
+FD10881,2/1/2025 0:00,C0220,Kochi,Green Bowl,Fast Food,1608.05,50,3.3,Delivered,Wallet
+FD10882,11/7/2025 0:00,C0071,unknown,Green Bowl,Healthy Food,706.86,15,4.1,Delivered,Card
+FD10883,6/13/2025 0:00,C0319,Kozhikode,Spice Garden,Pizza,1217.85,49,4.2,Delivered,UPI
+FD10884,2/26/2025 0:00,C0020,Thrissur,Green Bowl,Healthy Food,590.89,33,5,Delivered,Wallet
+FD10885,10/24/2025 0:00,C0229,Kannur,Tasty Treats,Chinese,1118.88,43,5,Delivered,UPI
+FD10886,9/26/2025 0:00,C0049,Thiruvananthapuram,Pizza Corner,Fast Food,1381.97,23,5,Delivered,Cash
+FD10887,1/20/2025 0:00,C0241,Thrissur,Dragon Wok,Indian,1448.88,55,3.6,Delivered,UPI
+FD10888,3/12/2025 0:00,C0173,Kottayam,Cafe Aroma,Pizza,825.81,54,3.3,Delivered,Card
+FD10889,1/6/2025 0:00,C0339,Kozhikode,Malabar Kitchen,Chinese,974.65,50,4.4,Delivered,Cash
+FD10890,4/9/2025 0:00,C0229,Kannur,Grill House,Fast Food,680.87,18,3.6,Delivered,Card
+FD10891,2/6/2025 0:00,C0131,Kozhikode,Burger Hub,Indian,403.98,49,3.8,Delivered,UPI
+FD10892,9/17/2025 0:00,C0031,Kozhikode,Grill House,Healthy Food,557.67,43,3.9,Delivered,UPI
+FD10893,7/10/2025 0:00,C0209,Kannur,Dragon Wok,Healthy Food,1652.39,17,5,Delivered,UPI
+FD10894,12/24/2025 0:00,C0155,Thrissur,Pizza Corner,Healthy Food,639.07,0,4,Cancelled,UPI
+FD10895,10/1/2025 0:00,C0019,Kannur,Dosa Point,Indian,1757.6,43,2.4,Delivered,Cash
+FD10896,8/12/2025 0:00,C0204,Kottayam,Malabar Kitchen,Desserts,525.68,45,4.3,Delivered,UPI
+FD10897,7/5/2025 0:00,C0074,Kottayam,Dragon Wok,Indian,1334.76,40,3.6,Delivered,Cash
+FD10898,1/20/2025 0:00,C0082,Thiruvananthapuram,Burger Hub,Chinese,1084.16,0,4,Cancelled,UPI
+FD10899,1/26/2025 0:00,C0004,Kozhikode,Pizza Corner,Indian,1290.74,57,3.8,Delivered,UPI
+FD10900,8/13/2025 0:00,C0131,Kannur,Malabar Kitchen,Indian,1201.85,54,3.7,Delivered,Cash
+FD10901,1/2/2025 0:00,C0077,Thrissur,Burger Hub,Fast Food,1307.34,10,4.9,Delivered,UPI
+FD10902,1/16/2025 0:00,C0026,Thiruvananthapuram,Malabar Kitchen,Indian,1641.32,34,3.1,Delivered,UPI
+FD10903,3/21/2025 0:00,C0153,Thiruvananthapuram,Dosa Point,Chinese,1066.63,36,3.8,Delivered,UPI
+FD10904,11/19/2025 0:00,C0078,Kottayam,Dosa Point,Pizza,233.99,15,4.8,Delivered,UPI
+FD10905,6/17/2025 0:00,C0047,Thiruvananthapuram,Tasty Treats,Healthy Food,574.99,39,3.7,Delivered,Cash
+FD10906,9/16/2025 0:00,C0164,Kochi,Burger Hub,Pizza,1309.81,54,2.8,Delivered,UPI
+FD10907,5/31/2025 0:00,C0023,Kottayam,Pizza Corner,Fast Food,950.05,24,4.7,Delivered,UPI
+FD10908,3/5/2025 0:00,C0347,Thiruvananthapuram,Grill House,Indian,1041.57,42,4.7,Delivered,Cash
+FD10909,5/16/2025 0:00,C0165,Kottayam,Pizza Corner,Healthy Food,1122.26,26,4.2,Delivered,Cash
+FD10910,2/3/2025 0:00,C0349,Thrissur,Burger Hub,Indian,762.82,29,2.9,Delivered,Cash
+FD10911,10/9/2025 0:00,C0309,Kannur,Green Bowl,Indian,1420.14,57,4.3,Delivered,UPI
+FD10912,3/8/2025 0:00,C0343,Thrissur,Spice Garden,Indian,1335.54,31,3.1,Delivered,Wallet
+FD10913,5/18/2025 0:00,C0190,Kannur,Malabar Kitchen,Pizza,1320.02,44,4.2,Delivered,UPI
+FD10914,12/24/2025 0:00,C0149,Kannur,Cafe Aroma,Chinese,1321.72,14,3.8,Delivered,UPI
+FD10915,8/5/2025 0:00,C0252,Thiruvananthapuram,Pizza Corner,Pizza,1615.8,62,3,Delivered,Card
+FD10916,6/17/2025 0:00,C0029,Kannur,Dragon Wok,Chinese,1120.26,46,3.7,Delivered,Cash
+FD10917,7/18/2025 0:00,C0295,Kottayam,Green Bowl,Fast Food,1744.68,36,4,Delivered,Cash
+FD10918,10/14/2025 0:00,C0114,Kochi,Malabar Kitchen,Fast Food,320.24,45,3.6,Delivered,Card
+FD10919,4/3/2025 0:00,C0003,Kochi,Dosa Point,Indian,1181.69,20,4.7,Delivered,UPI
+FD10920,8/21/2025 0:00,C0084,Thiruvananthapuram,Tasty Treats,Fast Food,1324.44,0,4,Cancelled,Card
+FD10921,11/15/2025 0:00,C0085,Kochi,Malabar Kitchen,Fast Food,921.73,34,4.7,Delivered,Cash
+FD10922,7/28/2025 0:00,C0005,Kozhikode,Pizza Corner,Fast Food,604.19,0,4,Cancelled,UPI
+FD10923,6/12/2025 0:00,C0235,Kannur,Grill House,Indian,1044.06,32,3.7,Delivered,UPI
+FD10924,2/22/2025 0:00,C0034,Kozhikode,Burger Hub,Pizza,732.78,30,3.6,Delivered,UPI
+FD10925,4/1/2025 0:00,C0297,Kochi,Grill House,Chinese,1647.33,47,2.9,Delivered,Wallet
+FD10926,12/12/2025 0:00,C0159,Kozhikode,Green Bowl,Indian,719.41,41,4.2,Delivered,UPI
+FD10927,7/17/2025 0:00,C0252,Thiruvananthapuram,Grill House,Indian,415.19,46,3.7,Delivered,UPI
+FD10928,4/20/2025 0:00,C0119,Kannur,Malabar Kitchen,Fast Food,1088.33,38,2.5,Delivered,Cash
+FD10929,6/2/2025 0:00,C0047,Kochi,Tasty Treats,Chinese,785.27,45,3.6,Delivered,Card
+FD10930,7/30/2025 0:00,C0064,Kottayam,Dosa Point,Pizza,281.11,33,3.5,Delivered,UPI
+FD10931,7/16/2025 0:00,C0227,Kozhikode,Malabar Kitchen,Indian,1068.94,67,4.7,Delivered,Card
+FD10932,9/13/2025 0:00,C0251,unknown,Pizza Corner,Pizza,1023.58,18,3.2,Delivered,Cash
+FD10933,4/4/2025 0:00,C0094,Kottayam,Tasty Treats,Chinese,410.97,54,2.9,Delivered,Card
+FD10934,8/25/2025 0:00,C0125,Kozhikode,Dosa Point,Fast Food,1124.03,56,4.6,Delivered,UPI
+FD10935,6/11/2025 0:00,C0331,Kottayam,Pizza Corner,Healthy Food,1073.16,0,4,Cancelled,UPI
+FD10936,12/10/2025 0:00,C0299,Thrissur,Dragon Wok,Chinese,1419.67,67,3.2,Delivered,Cash
+FD10937,2/27/2025 0:00,C0145,Kottayam,Dosa Point,Indian,727.44,51,3.5,Delivered,UPI
+FD10938,2/24/2025 0:00,C0085,Kozhikode,Burger Hub,Fast Food,537.92,51,4.3,Delivered,Cash
+FD10939,6/18/2025 0:00,C0106,Kochi,Grill House,Desserts,1718.05,38,2.6,Delivered,UPI
+FD10940,7/5/2025 0:00,C0189,Kochi,Spice Garden,Desserts,1062.85,35,2.9,Delivered,Card
+FD10941,9/10/2025 0:00,C0199,Kozhikode,Dosa Point,Indian,165.6,35,4,Delivered,Card
+FD10942,5/28/2025 0:00,C0065,Kozhikode,Green Bowl,Pizza,1498.8,43,5,Delivered,Card
+FD10943,11/30/2025 0:00,C0024,Kottayam,Dosa Point,Chinese,450.55,56,3.6,Delivered,Wallet
+FD10944,6/23/2025 0:00,C0174,Kozhikode,Dragon Wok,Indian,1440.54,0,4,Cancelled,Card
+FD10945,2/17/2025 0:00,C0280,Kannur,Dosa Point,Pizza,1304.67,26,4.9,Delivered,UPI
+FD10946,2/13/2025 0:00,C0054,Thiruvananthapuram,Dosa Point,Fast Food,1747.61,49,5,Delivered,UPI
+FD10947,12/22/2025 0:00,C0143,Kozhikode,Cafe Aroma,Fast Food,1742.17,50,3.5,Delivered,Card
+FD10948,2/18/2025 0:00,C0057,Kottayam,Dragon Wok,Healthy Food,581.01,47,3.9,Delivered,Wallet
+FD10949,12/12/2025 0:00,C0085,Kochi,Cafe Aroma,Chinese,1407.64,48,5,Delivered,Wallet
+FD10950,4/12/2025 0:00,C0215,Thiruvananthapuram,Green Bowl,Pizza,652.32,34,3.1,Delivered,Card
+FD10951,2/4/2025 0:00,C0101,Kottayam,Pizza Corner,Chinese,1177.05,26,4.9,Delivered,UPI
+FD10952,4/22/2025 0:00,C0093,Thrissur,Pizza Corner,Indian,1124.21,27,3.5,Delivered,Wallet
+FD10953,8/13/2025 0:00,C0349,Kottayam,Dosa Point,Chinese,211.63,17,4.4,Delivered,Wallet
+FD10954,6/6/2025 0:00,C0061,Thrissur,Tasty Treats,Desserts,128.71,41,3.9,Delivered,Cash
+FD10955,10/14/2025 0:00,C0067,Kannur,Spice Garden,Fast Food,217.04,37,3.5,Delivered,Card
+FD10956,8/12/2025 0:00,C0326,Kannur,Pizza Corner,Indian,334.94,32,3.5,Delivered,Cash
+FD10957,5/27/2025 0:00,C0193,Kannur,Grill House,Pizza,552.86,10,4.6,Delivered,Wallet
+FD10958,8/20/2025 0:00,C0016,Kochi,Dragon Wok,Desserts,1643.68,22,4.9,Delivered,UPI
+FD10959,12/21/2025 0:00,C0149,Thrissur,Dragon Wok,Desserts,991.3,53,3.8,Delivered,Card
+FD10960,5/31/2025 0:00,C0198,Kochi,Burger Hub,Fast Food,1458.78,29,4.2,Delivered,UPI
+FD10961,2/26/2025 0:00,C0089,Thiruvananthapuram,Spice Garden,Chinese,1528.36,43,4.4,Delivered,UPI
+FD10962,5/30/2025 0:00,C0192,Thiruvananthapuram,Pizza Corner,Fast Food,1354.7,20,3.6,Delivered,UPI
+FD10963,11/3/2025 0:00,C0227,Thrissur,Cafe Aroma,Healthy Food,777.53,57,4.3,Delivered,UPI
+FD10964,3/21/2025 0:00,C0088,Kozhikode,Tasty Treats,Healthy Food,1571.28,36,4.6,Delivered,UPI
+FD10965,12/13/2025 0:00,C0285,Kannur,Dragon Wok,Healthy Food,1366.64,42,5,Delivered,Wallet
+FD10966,8/3/2025 0:00,C0159,Thiruvananthapuram,Green Bowl,Fast Food,1368.49,68,3.5,Delivered,Cash
+FD10967,8/8/2025 0:00,C0338,Thrissur,Green Bowl,Indian,1634.64,58,3.5,Delivered,Card
+FD10968,4/26/2025 0:00,C0031,Kottayam,Dosa Point,Fast Food,1125.75,34,4.6,Delivered,UPI
+FD10969,12/2/2025 0:00,C0114,Kannur,Grill House,Indian,1008.01,30,4.7,Delivered,UPI
+FD10970,1/14/2025 0:00,C0253,Thiruvananthapuram,Green Bowl,Indian,1615.47,34,3.8,Delivered,Card
+FD10971,4/20/2025 0:00,C0314,Kottayam,Tasty Treats,Fast Food,883.5,45,3.7,Delivered,Card
+FD10972,6/2/2025 0:00,C0078,Kochi,Grill House,Pizza,1483.44,37,4.4,Delivered,Cash
+FD10973,6/24/2025 0:00,C0344,Thrissur,Malabar Kitchen,Healthy Food,210.46,33,3.6,Delivered,Card
+FD10974,6/23/2025 0:00,C0068,Kozhikode,Cafe Aroma,Pizza,122.17,57,3.6,Delivered,Card
+FD10975,2/23/2025 0:00,C0146,Kannur,Tasty Treats,Healthy Food,1007.53,37,4.1,Delivered,Cash
+FD10976,3/24/2025 0:00,C0111,Kottayam,Cafe Aroma,Pizza,243.67,0,4,Cancelled,Wallet
+FD10977,2/4/2025 0:00,C0149,Kannur,Green Bowl,Pizza,1760.59,39,3.7,Delivered,Card
+FD10978,7/28/2025 0:00,C0316,Kannur,Dosa Point,Indian,129.24,0,4,Cancelled,Cash
+FD10979,5/9/2025 0:00,C0257,Kozhikode,Malabar Kitchen,Fast Food,1326.49,0,4,Cancelled,UPI
+FD10980,7/26/2025 0:00,C0279,Kottayam,Dosa Point,Indian,528.89,51,3.1,Delivered,UPI
+FD10981,8/4/2025 0:00,C0089,Kochi,Malabar Kitchen,Indian,1745.49,29,3.3,Delivered,UPI
+FD10982,9/14/2025 0:00,C0332,Thrissur,Dosa Point,Indian,760.99,27,4.1,Delivered,Card
+FD10983,7/19/2025 0:00,C0153,Kochi,Dragon Wok,Healthy Food,165.84,44,3.2,Delivered,Card
+FD10984,8/25/2025 0:00,C0229,Kottayam,Green Bowl,Pizza,165.25,51,3.5,Delivered,UPI
+FD10985,8/3/2025 0:00,C0245,Kannur,Green Bowl,Desserts,1049.67,39,3.5,Delivered,Cash
+FD10986,8/27/2025 0:00,C0233,Kottayam,Malabar Kitchen,Desserts,1777.68,21,4,Delivered,UPI
+FD10987,8/14/2025 0:00,C0211,Kannur,Dragon Wok,Healthy Food,1766.02,20,5,Delivered,UPI
+FD10988,4/26/2025 0:00,C0169,Thiruvananthapuram,Tasty Treats,Indian,686.62,19,4.7,Delivered,Wallet
+FD10989,3/31/2025 0:00,C0227,Kannur,Tasty Treats,Healthy Food,930.94,15,4.4,Delivered,UPI
+FD10990,10/15/2025 0:00,C0317,Thrissur,Spice Garden,Healthy Food,288.77,39,3.8,Delivered,UPI
+FD10991,5/6/2025 0:00,C0137,Kottayam,Burger Hub,Healthy Food,997.26,53,3.6,Delivered,Cash
+FD10992,7/20/2025 0:00,C0179,Kottayam,Spice Garden,Indian,1127.5,38,4.3,Delivered,UPI
+FD10993,3/13/2025 0:00,C0064,Thrissur,Cafe Aroma,Indian,541.78,10,4.8,Delivered,Card
+FD10994,6/7/2025 0:00,C0125,Thiruvananthapuram,Cafe Aroma,Desserts,1148.35,36,3.5,Delivered,Wallet
+FD10995,7/13/2025 0:00,C0271,Thrissur,Spice Garden,Indian,1631.48,36,4.1,Delivered,Cash
+FD10996,8/17/2025 0:00,C0225,Thrissur,Spice Garden,Chinese,121.6,65,2.4,Delivered,Cash
+FD10997,7/12/2025 0:00,C0074,Kannur,Dragon Wok,Fast Food,504.61,19,4.4,Delivered,UPI
+FD10998,5/12/2025 0:00,C0192,Kozhikode,Tasty Treats,Indian,472.66,33,4.6,Delivered,Cash
+FD10999,12/18/2025 0:00,C0285,Thrissur,Malabar Kitchen,Indian,328.13,60,3.6,Delivered,UPI
+FD11000,7/7/2025 0:00,C0044,Thrissur,Dosa Point,Desserts,399.05,44,5,Delivered,UPI
